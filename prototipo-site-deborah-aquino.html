@@ -256,6 +256,27 @@ footer .rt p+p{margin-top:6px}
 @-webkit-keyframes sobe{from{-webkit-transform:translateY(40px);opacity:0}to{-webkit-transform:none;opacity:.55}}
 @keyframes sobe{from{transform:translateY(40px);opacity:0}to{transform:none;opacity:.55}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* movimento: só três toques leves, e nada para quem pede menos movimento */
+.frente{transition:transform .35s var(--ease),border-color .35s var(--ease),box-shadow .35s var(--ease)}
+.frente:hover{border-color:var(--ouro);box-shadow:var(--sh-2)}
+.frente .ic{transition:background .35s var(--ease),color .35s var(--ease)}
+.frente:hover .ic{background:var(--ouro);color:#fff}
+@media (prefers-reduced-motion:no-preference){
+  .frente:hover{-webkit-transform:translateY(-3px);transform:translateY(-3px)}
+  .hero .wrap>div:first-child>*{-webkit-animation:entra .8s var(--ease) both;animation:entra .8s var(--ease) both}
+  .hero .wrap>div:first-child>:nth-child(2){-webkit-animation-delay:.08s;animation-delay:.08s}
+  .hero .wrap>div:first-child>:nth-child(3){-webkit-animation-delay:.16s;animation-delay:.16s}
+  .hero .wrap>div:first-child>:nth-child(4){-webkit-animation-delay:.24s;animation-delay:.24s}
+  .hero .wrap>div:first-child>:nth-child(5){-webkit-animation-delay:.32s;animation-delay:.32s}
+  .retrato{-webkit-animation:entra-foto 1.1s var(--ease) .15s both;animation:entra-foto 1.1s var(--ease) .15s both}
+  .js .surge{opacity:0;-webkit-transform:translateY(18px);transform:translateY(18px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+  .js .surge.visto{opacity:1;-webkit-transform:none;transform:none}
+}
+@-webkit-keyframes entra{from{opacity:0;-webkit-transform:translateY(14px)}to{opacity:1;-webkit-transform:none}}
+@keyframes entra{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@-webkit-keyframes entra-foto{from{opacity:0;-webkit-transform:scale(.97)}to{opacity:1;-webkit-transform:none}}
+@keyframes entra-foto{from{opacity:0;transform:scale(.97)}to{opacity:1;transform:none}}
+
 
 /* ---------- tablet ---------- */
 @media (min-width:760px){
@@ -520,6 +541,22 @@ footer .rt p+p{margin-top:6px}
   m.addEventListener('click',function(e){
     if(e.target.tagName==='A'){m.className='menu';b.setAttribute('aria-expanded','false');}
   });
+})();
+(function(){
+  /* seções surgem de leve ao rolar; sem suporte ou com movimento reduzido, tudo aparece normal */
+  if(!('IntersectionObserver' in window))return;
+  if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var alvos=document.querySelectorAll('main section .cab, .trab>*, .frente, .faixa p, .escritorio>*, .processo li, .faq>*, .contato>*');
+  document.documentElement.className+=' js';
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){if(e.isIntersecting){e.target.className+=' visto';io.unobserve(e.target);}});
+  },{rootMargin:'0px 0px -8% 0px',threshold:.08});
+  for(var i=0;i<alvos.length;i++){
+    var el=alvos[i];el.className+=' surge';
+    var irmaos=el.parentNode.children,idx=Array.prototype.indexOf.call(irmaos,el);
+    if(idx>0&&idx<6)el.style.transitionDelay=(idx*70)+'ms';
+    io.observe(el);
+  }
 })();
 </script>
 </body>
