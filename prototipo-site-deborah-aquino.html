@@ -1,13 +1,14 @@
 <!DOCTYPE html>
 <!--
-  PROTÓTIPO EM UM ÚNICO ARQUIVO. Abra com dois cliques no navegador. Não precisa de pasta nem de internet.
+  PROTÓTIPO EM UM ÚNICO ARQUIVO, no mesmo padrão do protótipo da ARCA (estrutura, tokens e componentes).
+  Abra com dois cliques no navegador. Funciona em navegadores de 2017 em diante.
 
   O QUE AINDA PRECISA SER TROCADO (tudo marcado no site com fundo rosado e sublinhado pontilhado, class="ex"):
    1. Apresentação do escritório (seção "O escritório").
    2. Número do endereço na Av. Presidente Castelo Branco.
    3. E-mail de contato.
-   4. Número da OAB no rodapé.
-   5. Descrições das áreas e dos passos do atendimento (a advogada deve revisar).
+   4. Número da OAB (rodapé).
+   5. Descrições das áreas, passos do atendimento e perguntas frequentes (a advogada deve revisar).
   Ao trocar um texto, apague também class="ex" daquele trecho.
 
   ANTES DE PUBLICAR:
@@ -21,285 +22,305 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Déborah Aquino Advogados Associados | Boa Vista, Roraima (protótipo)</title>
+<title>Déborah Aquino Advogados Associados · Boa Vista, Roraima (protótipo)</title>
 <meta name="description" content="Escritório de advocacia em Boa Vista, Roraima. Direito do Trabalho, Civil, do Consumidor, Penal, Empresarial e de Família. Protótipo de site.">
-<!-- PROTÓTIPO: impede que buscadores publiquem esta versão. Apague a linha abaixo quando o site for ao ar. -->
 <meta name="robots" content="noindex, nofollow">
-<meta property="og:title" content="Déborah Aquino Advogados Associados | Boa Vista, Roraima">
+<meta property="og:title" content="Déborah Aquino Advogados Associados · Boa Vista, Roraima">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#1e3b34">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231e3b34'/%3E%3Cpath d='M4 24 L11 12 L13 11 L21 11 L23 13 L28 24Z' fill='%23e7b9cc'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#14231f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2314231f'/%3E%3Cpath d='M4 24 L11 12 L13 11 L21 11 L23 13 L28 24Z' fill='%23e7b9cc'/%3E%3C/svg%3E">
 <!-- No site real: dados do escritório para o Google (LegalService), com endereço completo e número da OAB. -->
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LegalService", "name": "Déborah Aquino Advogados Associados", "url": "https://exemplo.com.br", "telephone": "+55 95 98101-0825", "address": {"@type": "PostalAddress", "streetAddress": "Av. Presidente Castelo Branco", "addressLocality": "Boa Vista", "addressRegion": "RR", "addressCountry": "BR"}, "areaServed": {"@type": "State", "name": "Roraima"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:00", "closes": "18:00"}]}</script>
 <style>
-/* Déborah Aquino Advogados Associados — protótipo
-   Tokens no estilo Open Props (variáveis no topo). Sem light-dark(), sem grid obrigatório, sem clamp().
-   Requer navegadores de 2017 em diante (variáveis CSS).
-   Layout feito com blocos e flexbox; telas maiores entram por @media. */
-
-:root {
-  /* cores */
-  --color-bg: #eef1ec;
-  --color-panel: #ffffff;
-  --color-ink: #17211e;
-  --color-soft: #4c5d57;
-  --color-deep: #1e3b34;
-  --color-deep-ink: #eef3ef;
-  --color-ipe: #9b3f67;
-  --color-ipe-dark: #82335a;
-  --color-ipe-tint: #f6e4ec;
-  --color-line: #cfd8d2;
-  /* fontes (já instaladas no aparelho, sem baixar nada) */
-  --font-serif: Georgia, "Times New Roman", serif;
-  --font-sans: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  /* escala de tamanhos */
-  --size-1: 4px;  --size-2: 8px;  --size-3: 12px; --size-4: 16px;
-  --size-5: 20px; --size-6: 24px; --size-7: 28px; --size-8: 32px;
-  --size-10: 40px; --size-12: 56px; --size-14: 80px; --size-16: 96px;
-  --radius-round: 999px;
-  --radius-1: 3px;
-  --width-page: 1180px;
+:root{
+  --ipe:#9B3F67;       /* rosa de ipê: ação principal e destaque */
+  --ipe-dk:#82335A;
+  --ipe-cl:#E7A9C4;    /* ipê claro, para fundo escuro */
+  --tinta:#14231F;     /* texto e fundos escuros (verde quase preto) */
+  --tinta-2:#1E3B34;
+  --papel:#F2F4EF;     /* fundo */
+  --areia:#E4E9E2;
+  --linha:rgba(20,35,31,.12);
+  --linha-f:rgba(20,35,31,.22);
+  --cinza:#5A6762;
+  --cinza-2:#46524D;
+  --zap:#1C8C4E;
+  --marca-ex:#F6E4EC;  /* fundo do texto de exemplo */
+  --r-s:6px; --r-m:12px; --r-l:22px;
+  --max:1200px;
+  --ease:cubic-bezier(.25,0,.3,1);
+  --sh-1:0 1px 2px -1px rgba(20,35,31,.10),0 2px 6px -2px rgba(20,35,31,.08);
+  --sh-2:0 3px 5px -2px rgba(20,35,31,.08),0 8px 16px -6px rgba(20,35,31,.14);
+  --sh-3:0 -1px 3px 0 rgba(20,35,31,.04),0 4px 8px -2px rgba(20,35,31,.08),0 16px 34px -8px rgba(20,35,31,.20);
+  --vidro-escuro:rgba(255,255,255,.07);
+  --vidro-borda:rgba(255,255,255,.16);
+  --fd:'Archivo',Georgia,'Times New Roman',serif;
+  --f:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
 }
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--f);font-size:17px;line-height:1.6;color:var(--tinta);background:var(--papel);-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus{outline:3px solid var(--ipe);outline-offset:2px}
+:focus:not(:focus-visible){outline:0}
+:focus-visible{outline:3px solid var(--ipe);outline-offset:2px;border-radius:2px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--fd);font-weight:700;line-height:1.1;letter-spacing:-.01em;margin:0}
+h1{font-size:38px;font-size:clamp(2.2rem,5.2vw,4rem);font-weight:800}
+h2{font-size:30px;font-size:clamp(1.8rem,3.2vw,2.6rem)}
+h3{font-size:1.22rem;line-height:1.25}
+p{margin:0}
+.lead{font-size:1.12rem;color:var(--cinza);max-width:60ch}
+.small{font-size:.88rem}
 
-* { box-sizing: border-box; }
+/* texto de exemplo: bem marcado para ser trocado */
+.ex{background:var(--marca-ex);text-decoration:underline dotted var(--ipe);text-underline-offset:4px;-webkit-text-decoration:underline dotted var(--ipe)}
+.dark .ex,.aviso .ex,footer .ex{color:var(--tinta);padding:0 4px;border-radius:3px}
+.aviso .ex{background:#fff}
 
-html { scroll-behavior: smooth; scroll-padding-top: 110px; -webkit-text-size-adjust: 100%; }
+.olho{display:inline-flex;align-items:center;font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ipe);margin-bottom:16px}
+.olho:before{content:"";width:22px;height:2px;margin-right:10px;background:currentColor}
+.dark .olho{color:var(--ipe-cl)}
 
-body {
-  margin: 0;
-  background: var(--color-bg);
-  color: var(--color-ink);
-  font: 16px/1.6 var(--font-sans);
+.aviso{background:var(--ipe);color:#fff;font-size:.82rem;text-align:center;padding:7px 14px}
+.aviso b{font-weight:700}
+
+/* topo */
+header.topo{position:-webkit-sticky;position:sticky;top:0;z-index:40;background:rgba(242,244,239,.96);border-bottom:1px solid var(--linha)}
+@supports ((-webkit-backdrop-filter:blur(1px)) or (backdrop-filter:blur(1px))){
+  header.topo{background:rgba(242,244,239,.72);-webkit-backdrop-filter:blur(16px) saturate(160%);backdrop-filter:blur(16px) saturate(160%)}
 }
+.topo .wrap{display:flex;align-items:center;min-height:68px}
+.marca{text-decoration:none;font-family:var(--fd);font-weight:800;font-size:1.12rem;line-height:1.1}
+.marca small{display:block;font-family:var(--f);font-weight:500;font-size:.64rem;letter-spacing:.2em;text-transform:uppercase;color:var(--cinza);margin-top:3px}
+.burger{margin-left:auto;background:none;border:1.5px solid var(--tinta);border-radius:999px;padding:8px 16px;font-weight:600;cursor:pointer}
+nav.menu{display:none;position:absolute;left:0;right:0;top:100%;background:var(--papel);border-bottom:1px solid var(--linha);padding:8px 20px 18px;box-shadow:var(--sh-2)}
+nav.menu.aberto{display:block}
+nav.menu a{display:block;text-decoration:none;font-weight:500;padding:12px 0;border-bottom:1px solid var(--linha)}
+nav.menu a.btn{display:flex;margin-top:16px;border-bottom:0;color:#fff}
 
-h1, h2, h3 { font-family: var(--font-serif); font-weight: 600; line-height: 1.12; margin: 0; }
-h2 { font-size: 30px; margin-bottom: 18px; }
-h3 { font-size: 21px; line-height: 1.25; margin-bottom: 6px; }
-p { margin: 0 0 14px; max-width: 64ch; }
-a { color: inherit; }
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;border:0;cursor:pointer;text-decoration:none;font-weight:600;padding:12px 22px;border-radius:999px;font-size:.98rem;line-height:1.2;text-align:center}
+.btn:active{-webkit-transform:translateY(1px);transform:translateY(1px)}
+.btn-ipe{background:var(--ipe);color:#fff;box-shadow:0 6px 18px -8px rgba(155,63,103,.7)}
+.btn-ipe:hover{background:var(--ipe-dk)}
+.btn-tinta{background:var(--tinta);color:#fff}
+.btn-linha{background:transparent;border:1.5px solid currentColor}
+.btn-zap{background:var(--zap);color:#fff}
+.btn-zap:hover{background:#177A43}
 
-a:focus, .btn:focus { outline: 3px solid var(--color-ipe); outline-offset: 3px; }
+/* abertura */
+.hero{background:var(--tinta);color:#fff;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;left:0;right:0;top:0;bottom:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:32px 32px}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr);gap:36px;padding-top:48px;padding-bottom:48px;align-items:center}
+.hero h1{max-width:14ch}
+.hero .lead{color:#CBD4CF;margin-top:20px}
+.hero .acoes{display:flex;flex-wrap:wrap;margin:28px -6px 0}
+.hero .acoes .btn{margin:0 6px 12px}
+.hero .btn-linha{color:#fff;background:rgba(255,255,255,.06)}
+.selos{display:flex;flex-wrap:wrap;margin:22px 0 0;padding:0;list-style:none;color:#CBD4CF;font-size:.9rem}
+.selos li{display:flex;align-items:center;margin:0 22px 10px 0}
+.selos li:before{content:"";width:8px;height:8px;margin-right:10px;border-radius:50%;background:var(--ipe-cl);box-shadow:0 0 0 4px rgba(231,169,196,.2)}
+.paisagem{border-radius:var(--r-l);overflow:hidden;background:var(--vidro-escuro);border:1px solid var(--vidro-borda)}
+.paisagem svg{width:100%;height:auto}
+.paisagem figcaption{padding:10px 16px 12px;font-size:.8rem;color:#A9B6B0}
+.paisagem{margin:0}
 
-.wrap { max-width: var(--width-page); margin: 0 auto; padding: 0 20px; }
+/* seções */
+section{padding:60px 0}
+.areia{background:var(--areia)}
+.cab{margin-bottom:34px}
+.cab .lead{margin-top:14px}
 
-/* Texto de exemplo: bem marcado para ser trocado */
-.ex {
-  background: var(--color-ipe-tint);
-  text-decoration: underline dotted var(--color-ipe);
-  text-underline-offset: 4px;
-  -webkit-text-decoration: underline dotted var(--color-ipe);
+/* áreas */
+.frentes{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+.frente{background:#fff;border:1px solid var(--linha);border-radius:var(--r-l);padding:24px 22px;box-shadow:var(--sh-1)}
+.frente .ic{width:46px;height:46px;border-radius:12px;background:rgba(155,63,103,.09);display:flex;align-items:center;justify-content:center;color:var(--ipe);margin-bottom:14px}
+.frente .ic svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.frente h3{margin-bottom:8px}
+.frente p{color:var(--cinza);font-size:.95rem}
+
+/* escritório */
+.escritorio{display:grid;grid-template-columns:minmax(0,1fr);gap:32px}
+.escritorio p+p{margin-top:14px}
+.checks{list-style:none;padding:0;margin:0}
+.checks li{padding:16px 0 16px 32px;position:relative;border-bottom:1px solid var(--linha-f)}
+.checks li:first-child{border-top:1px solid var(--linha-f)}
+.checks li:before{content:"";position:absolute;left:2px;top:26px;width:13px;height:7px;border-left:2.5px solid var(--ipe);border-bottom:2.5px solid var(--ipe);-webkit-transform:rotate(-45deg);transform:rotate(-45deg)}
+.checks b{display:block;font-family:var(--fd);font-size:1.1rem;font-weight:700}
+.checks span{color:var(--cinza);font-size:.94rem}
+
+/* atendimento: sequência real, por isso numerada */
+.processo{display:grid;grid-template-columns:minmax(0,1fr);gap:0;margin:0;padding:0;list-style:none}
+.processo li{padding:22px 0 24px;border-top:2px solid var(--tinta);position:relative}
+.processo li:before{content:"";position:absolute;top:-7px;left:0;width:12px;height:12px;border-radius:50%;background:var(--ipe);box-shadow:0 0 0 4px var(--papel)}
+.processo b{display:block;font-family:var(--fd);font-weight:800;font-size:2rem;color:var(--ipe);line-height:1}
+.processo h3{margin:12px 0 8px}
+.processo p{font-size:.95rem;color:var(--cinza)}
+
+/* dúvidas */
+.faq{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+.faq details{border-bottom:1px solid var(--linha-f)}
+.faq summary{list-style:none;cursor:pointer;padding:20px 40px 20px 0;font-weight:600;font-size:1.04rem;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";position:absolute;right:6px;top:50%;margin-top:-16px;font-size:1.7rem;line-height:1;color:var(--ipe);font-weight:400}
+.faq details[open] summary:after{content:"\2212"}
+.faq details p{padding:0 40px 22px 0;color:var(--cinza-2)}
+
+/* chamada */
+.cta{background:var(--ipe);color:#fff;padding:56px 0;position:relative;overflow:hidden}
+.cta .wrap{position:relative}
+.cta h2{max-width:20ch}
+.cta p{color:#F9E3EC;margin-top:12px;max-width:52ch}
+.cta .acoes{display:flex;flex-wrap:wrap;margin:26px -6px 0}
+.cta .acoes .btn{margin:0 6px 12px}
+.cta .btn-linha{color:#fff}
+
+/* rodapé */
+footer{background:var(--tinta);color:#A9B6B0;padding:52px 0 96px;font-size:.93rem}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+footer h4{color:#fff;margin:0 0 12px;font-size:.95rem;font-family:var(--fd)}
+footer a{text-decoration:none;display:block;padding:3px 0}
+footer a:hover{color:#fff}
+footer .marca{color:#fff}
+footer .rt{border-top:1px solid rgba(255,255,255,.12);margin-top:8px;padding-top:20px;font-size:.84rem}
+footer .rt p+p{margin-top:6px}
+
+/* botão fixo de WhatsApp no celular */
+.zap-fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:50;box-shadow:0 10px 24px -8px rgba(0,0,0,.45)}
+
+/* único movimento: o sol sobe ao abrir a página */
+@media (prefers-reduced-motion:no-preference){
+  .sol{-webkit-animation:sobe 2.4s ease-out both;animation:sobe 2.4s ease-out both}
 }
-.proto .ex { background: var(--color-panel); color: var(--color-ink); padding: 0 4px; border-radius: var(--radius-1); }
+@-webkit-keyframes sobe{from{-webkit-transform:translateY(40px);opacity:0}to{-webkit-transform:none;opacity:.55}}
+@keyframes sobe{from{transform:translateY(40px);opacity:0}to{transform:none;opacity:.55}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
-/* Faixa de protótipo */
-.proto { background: var(--color-ipe); color: var(--color-panel); font-size: 14px; text-align: center; padding: 8px 14px; }
-
-/* Topo */
-.topo {
-  position: -webkit-sticky;
-  position: sticky;
-  top: 0;
-  z-index: 5;
-  background: var(--color-deep);
-  color: var(--color-deep-ink);
+/* ---------- tablet ---------- */
+@media (min-width:760px){
+  .wrap{padding:0 28px}
+  section{padding:84px 0}
+  .burger{display:none}
+  nav.menu{display:flex;position:static;background:none;border:0;box-shadow:none;padding:0;margin-left:auto;align-items:center}
+  nav.menu a{border:0;padding:8px 11px;font-size:.95rem}
+  nav.menu a:hover{text-decoration:underline;text-underline-offset:5px}
+  nav.menu a.btn{margin:0 0 0 8px;padding:10px 18px}
+  nav.menu a.btn:hover{text-decoration:none}
+  .hero .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:48px;padding-top:72px;padding-bottom:68px}
+  .frentes{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+  .escritorio{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:56px;align-items:start}
+  .processo{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .processo li{padding-right:24px}
+  .faq{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:56px;align-items:start}
+  .cta{padding:72px 0}
+  footer{padding-bottom:60px}
+  footer .wrap{grid-template-columns:1.5fr 1fr 1fr 1fr;gap:32px}
+  footer .rt{grid-column:1/-1}
+  .zap-fixo{display:none}
 }
-.topo .wrap { padding-top: 10px; padding-bottom: 6px; }
-.brand { display: block; font-family: var(--font-serif); font-size: 20px; font-weight: 600; text-decoration: none; line-height: 1.15; }
-.brand small { display: block; font-family: var(--font-sans); font-size: 13px; font-weight: 400; opacity: .8; }
-nav { margin-top: 4px; }
-nav a { display: inline-block; text-decoration: none; font-size: 14px; padding: 8px 14px 8px 0; opacity: .9; }
-nav a:hover { opacity: 1; text-decoration: underline; text-underline-offset: 5px; }
-
-/* Botões */
-.btn {
-  display: inline-block;
-  min-height: 46px;
-  padding: 11px 22px;
-  border-radius: var(--radius-round);
-  border: 1.5px solid currentColor;
-  font: 600 15px/1.4 var(--font-sans);
-  text-align: center;
-  text-decoration: none;
-}
-.btn.solid { background: var(--color-ipe); border-color: var(--color-ipe); color: var(--color-panel); }
-.btn.solid:hover { background: var(--color-ipe-dark); border-color: var(--color-ipe-dark); }
-
-/* Abertura */
-.hero { background: var(--color-deep); color: var(--color-deep-ink); }
-.hero .wrap { padding-top: 40px; padding-bottom: 28px; }
-.hero h1 { font-size: 38px; max-width: 14ch; letter-spacing: -.01em; }
-.hero .lede { font-size: 17px; margin: 20px 0 26px; max-width: 46ch; opacity: .92; }
-.hero .acts { margin: 0; }
-.hero .btn { margin: 0 10px 12px 0; }
-.hero .btn:not(.solid) { color: var(--color-deep-ink); }
-.land { display: block; width: 100%; height: 200px; }
-
-/* Seções */
-section { padding: 56px 0; }
-.intro { color: var(--color-soft); font-size: 18px; }
-
-/* Áreas */
-.areas { margin-top: 24px; }
-.area { padding: 22px 0; border-top: 1px solid var(--color-line); }
-.area p { color: var(--color-soft); margin: 0; }
-
-/* Escritório */
-.office { background: var(--color-panel); }
-.facts { list-style: none; margin: 24px 0 0; padding: 0; }
-.facts li { padding: 16px 0; border-bottom: 1px solid var(--color-line); }
-.facts li:first-child { border-top: 1px solid var(--color-line); }
-.facts strong { display: block; font-family: var(--font-serif); font-size: 20px; font-weight: 600; }
-.facts span { color: var(--color-soft); font-size: 15px; }
-
-/* Atendimento */
-.steps { list-style: none; padding: 0; margin: 24px 0 0; counter-reset: s; }
-.steps li { counter-increment: s; padding-top: 18px; margin-bottom: 28px; border-top: 3px solid var(--color-deep); }
-.steps li:before {
-  content: "Passo " counter(s);
-  display: block;
-  font-size: 14px;
-  font-weight: 600;
-  color: var(--color-ipe);
-  margin-bottom: 6px;
-}
-.steps p { color: var(--color-soft); margin: 0; }
-
-/* Contato */
-.contact { background: var(--color-deep); color: var(--color-deep-ink); }
-.contact h2 { margin-bottom: 24px; }
-.contact .col { margin: 0 0 28px; }
-.contact dt { font-size: 14px; opacity: .75; margin-top: 14px; }
-.contact dt:first-child { margin-top: 0; }
-.contact dd { margin: 2px 0 0; font-size: 18px; }
-.contact .ex { color: var(--color-ink); padding: 0 4px; border-radius: var(--radius-1); }
-.contact .tel { text-decoration: none; }
-.contact .acts .btn { display: block; max-width: 280px; margin-bottom: 12px; }
-.contact .btn:not(.solid) { color: var(--color-deep-ink); }
-.contact .note { font-size: 14px; opacity: .8; margin: 4px 0 0; max-width: 34ch; }
-
-/* Rodapé */
-footer { padding: 28px 0 40px; font-size: 14px; color: var(--color-soft); }
-footer p { margin: 0 0 8px; }
-
-/* Movimento único: o sol sobe ao abrir a página */
-@media (prefers-reduced-motion: no-preference) {
-  .sun { -webkit-animation: rise 2.4s ease-out both; animation: rise 2.4s ease-out both; }
-}
-@-webkit-keyframes rise { from { -webkit-transform: translateY(40px); opacity: 0; } to { -webkit-transform: none; opacity: .55; } }
-@keyframes rise { from { transform: translateY(40px); opacity: 0; } to { transform: none; opacity: .55; } }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-
-/* ---------- Tablet (a partir de 700px) ---------- */
-@media (min-width: 700px) {
-  .wrap { padding: 0 32px; }
-  h2 { font-size: 38px; }
-  .topo .wrap { display: flex; align-items: center; justify-content: space-between; padding-top: 8px; padding-bottom: 8px; }
-  nav { margin-top: 0; }
-  nav a { font-size: 15px; padding: 10px 0 10px 20px; }
-  .hero h1 { font-size: 54px; }
-  .hero .lede { font-size: 19px; }
-  .hero .wrap { padding-top: 64px; }
-  .land { height: 260px; }
-  section { padding: 80px 0; }
-
-  .areas { display: flex; flex-wrap: wrap; justify-content: space-between; }
-  .area { width: 47%; }
-
-  .office .wrap { display: flex; justify-content: space-between; align-items: flex-start; }
-  .office-text { width: 56%; }
-  .facts { width: 38%; margin-top: 0; }
-
-  .steps { display: flex; justify-content: space-between; }
-  .steps li { width: 30%; margin-bottom: 0; }
-
-  .contact .cols { display: flex; flex-wrap: wrap; justify-content: space-between; }
-  .contact .col { width: 47%; }
-}
-
-/* ---------- Telas grandes (a partir de 1000px) ---------- */
-@media (min-width: 1000px) {
-  h2 { font-size: 44px; }
-  .hero h1 { font-size: 68px; }
-  .land { height: 320px; }
-  section { padding: 96px 0; }
-  .area { width: 30%; }
-  .contact .col { width: 30%; }
+@media (min-width:1020px){
+  .frentes{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
 </style>
 </head>
 <body>
 
-<div class="proto" role="note">
-  <b>Protótipo de demonstração.</b>
-  Os trechos com <span class="ex">fundo rosado e sublinhado pontilhado</span> são textos de exemplo, a trocar pelos do escritório.
-</div>
+<div class="aviso" role="note"><b>Protótipo de demonstração.</b> Os trechos com <span class="ex">fundo rosado e sublinhado pontilhado</span> são textos de exemplo, a trocar pelos do escritório.</div>
 
 <header class="topo">
   <div class="wrap">
-    <a class="brand" href="#inicio">Déborah Aquino<small>Advogados Associados</small></a>
-    <nav aria-label="Seções do site">
+    <a class="marca" href="#inicio">Déborah Aquino<small>Advogados Associados</small></a>
+    <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav class="menu" id="menu" aria-label="Principal">
       <a href="#areas">Áreas de atuação</a>
       <a href="#escritorio">O escritório</a>
       <a href="#atendimento">Atendimento</a>
+      <a href="#duvidas">Dúvidas</a>
       <a href="#contato">Contato</a>
+      <a class="btn btn-zap" href="https://wa.me/5595981010825" target="_blank" rel="noopener">WhatsApp</a>
     </nav>
   </div>
 </header>
 
 <main>
-  <div class="hero" id="inicio">
+  <div class="hero dark" id="inicio">
     <div class="wrap">
-      <h1>Déborah Aquino Advogados Associados</h1>
-      <p class="lede">Escritório de advocacia em Boa Vista, Roraima, com atuação nas esferas administrativa e judicial.</p>
-      <p class="acts">
-        <a class="btn solid" href="#contato">Falar com o escritório</a>
-        <a class="btn" href="#areas">Ver áreas de atuação</a>
-      </p>
+      <div>
+        <div class="olho">Boa Vista, Roraima</div>
+        <h1>Déborah Aquino Advogados Associados</h1>
+        <p class="lead">Escritório de advocacia com atuação nas esferas administrativa e judicial, em seis áreas do Direito.</p>
+        <div class="acoes">
+          <a class="btn btn-ipe" href="#contato">Falar com o escritório</a>
+          <a class="btn btn-linha" href="#areas">Ver áreas de atuação</a>
+        </div>
+        <ul class="selos">
+          <li>Segunda a sexta, das 8h às 18h</li>
+          <li>Bairro São Vicente</li>
+        </ul>
+      </div>
+      <figure class="paisagem">
+        <!-- Ilustração original: Monte Roraima (tepui) ao fundo e o lavrado com buritis -->
+        <svg viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ilustração do Monte Roraima ao fundo e do lavrado com buritis">
+          <rect width="1200" height="600" fill="#1b332d"/>
+          <circle class="sol" cx="930" cy="250" r="56" fill="#e7b9cc" opacity=".55"/>
+          <path d="M0 400 L120 380 L170 250 L188 218 L470 210 L520 235 L560 360 L700 392 L760 350 L800 290 L815 262 L990 258 L1010 282 L1050 380 L1200 394 L1200 600 L0 600Z" fill="#2c5148"/>
+          <path d="M188 218 L470 210 L476 226 L194 234Z" fill="#3a6459"/>
+          <path d="M815 262 L990 258 L994 272 L819 276Z" fill="#3a6459"/>
+          <path d="M0 450 C200 428 380 458 600 442 C820 426 1000 450 1200 436 L1200 600 L0 600Z" fill="#3f6b55"/>
+          <path d="M0 520 C260 502 520 528 760 512 C960 498 1100 514 1200 508 L1200 600 L0 600Z" fill="#4f7d5c"/>
+          <g fill="none" stroke="#14231f" stroke-linecap="round">
+            <g transform="translate(150 520) scale(1.2)"><path d="M0 0 L2 -90" stroke-width="6"/><path d="M2 -90 l-34 12 M2 -90 l-30 -12 M2 -90 l-12 -28 M2 -90 l14 -28 M2 -90 l32 -12 M2 -90 l34 10" stroke-width="3.5"/></g>
+            <g transform="translate(235 528)"><path d="M0 0 L-2 -90" stroke-width="6"/><path d="M-2 -90 l-34 12 M-2 -90 l-30 -12 M-2 -90 l-12 -28 M-2 -90 l14 -28 M-2 -90 l32 -12 M-2 -90 l34 10" stroke-width="3.5"/></g>
+            <g transform="translate(1040 524) scale(1.1)"><path d="M0 0 L3 -90" stroke-width="6"/><path d="M3 -90 l-34 12 M3 -90 l-30 -12 M3 -90 l-12 -28 M3 -90 l14 -28 M3 -90 l32 -12 M3 -90 l34 10" stroke-width="3.5"/></g>
+            <g transform="translate(660 506) scale(.6)"><path d="M0 0 L2 -90" stroke-width="7"/><path d="M2 -90 l-34 12 M2 -90 l-30 -12 M2 -90 l-12 -28 M2 -90 l14 -28 M2 -90 l32 -12 M2 -90 l34 10" stroke-width="4"/></g>
+          </g>
+        </svg>
+        <figcaption>Monte Roraima e o lavrado, paisagem do estado.</figcaption>
+      </figure>
     </div>
-    <!-- Ilustração original: Monte Roraima (tepui) ao fundo e o lavrado com buritis -->
-    <svg class="land" viewBox="0 0 1200 340" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Ilustração do Monte Roraima ao fundo e do lavrado com buritis">
-      <circle class="sun" cx="930" cy="120" r="46" fill="#e7b9cc" opacity=".55"/>
-      <path d="M0 230 L120 214 L170 120 L188 98 L470 92 L520 110 L560 200 L700 222 L760 196 L800 150 L815 132 L990 128 L1010 146 L1050 214 L1200 224 L1200 340 L0 340Z" fill="#2c5148"/>
-      <path d="M188 98 L470 92 L476 104 L194 110Z" fill="#3a6459"/>
-      <path d="M815 132 L990 128 L994 138 L819 142Z" fill="#3a6459"/>
-      <path d="M0 262 C200 240 380 270 600 254 C820 238 1000 262 1200 248 L1200 340 L0 340Z" fill="#3f6b55"/>
-      <path d="M0 296 C260 280 520 304 760 290 C960 278 1100 292 1200 286 L1200 340 L0 340Z" fill="#4f7d5c"/>
-      <g fill="#1b3029" stroke="#1b3029" stroke-linecap="round">
-        <g transform="translate(140 300)"><path d="M0 0 L2 -78" stroke-width="5" fill="none"/><path d="M2 -78 l-30 10 M2 -78 l-26 -10 M2 -78 l-10 -24 M2 -78 l12 -24 M2 -78 l28 -10 M2 -78 l30 8" stroke-width="3" fill="none"/></g>
-        <g transform="translate(205 306) scale(.75)"><path d="M0 0 L-2 -78" stroke-width="5" fill="none"/><path d="M-2 -78 l-30 10 M-2 -78 l-26 -10 M-2 -78 l-10 -24 M-2 -78 l12 -24 M-2 -78 l28 -10 M-2 -78 l30 8" stroke-width="3" fill="none"/></g>
-        <g transform="translate(1040 302) scale(.9)"><path d="M0 0 L3 -78" stroke-width="5" fill="none"/><path d="M3 -78 l-30 10 M3 -78 l-26 -10 M3 -78 l-10 -24 M3 -78 l12 -24 M3 -78 l28 -10 M3 -78 l30 8" stroke-width="3" fill="none"/></g>
-        <g transform="translate(640 296) scale(.55)"><path d="M0 0 L2 -78" stroke-width="5" fill="none"/><path d="M2 -78 l-30 10 M2 -78 l-26 -10 M2 -78 l-10 -24 M2 -78 l12 -24 M2 -78 l28 -10 M2 -78 l30 8" stroke-width="3" fill="none"/></g>
-      </g>
-    </svg>
   </div>
 
   <section id="areas">
     <div class="wrap">
-      <h2>Áreas de atuação</h2>
-      <p class="intro">O escritório atua nas seis áreas do Direito listadas abaixo.</p>
-      <div class="areas">
-        <div class="area">
+      <div class="cab">
+        <div class="olho">Áreas de atuação</div>
+        <h2>Seis áreas do Direito</h2>
+        <p class="lead">O escritório atua nas áreas abaixo. Em cada uma, o atendimento começa por entender a sua situação.</p>
+      </div>
+      <div class="frentes">
+        <div class="frente">
+          <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M3 13h18"/></svg></div>
           <h3>Direito do Trabalho</h3>
           <p class="ex">Questões entre empregados e empregadores, como verbas rescisórias, jornada de trabalho e acordos.</p>
         </div>
-        <div class="area">
+        <div class="frente">
+          <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h7"/></svg></div>
           <h3>Direito Civil</h3>
           <p class="ex">Contratos, cobranças, indenizações e outras questões do dia a dia entre pessoas e empresas.</p>
         </div>
-        <div class="area">
+        <div class="frente">
+          <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5L16 9.5"/></svg></div>
           <h3>Direito do Consumidor</h3>
           <p class="ex">Questões sobre compras, serviços, bancos e planos, na relação entre cliente e fornecedor.</p>
         </div>
-        <div class="area">
+        <div class="frente">
+          <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M7 20h10M5 8h14"/><path d="M5 8l-3 7a3 3 0 0 0 6 0zM19 8l-3 7a3 3 0 0 0 6 0z"/></svg></div>
           <h3>Direito Penal</h3>
           <p class="ex">Acompanhamento e defesa em inquéritos e processos criminais, em todas as fases.</p>
         </div>
-        <div class="area">
+        <div class="frente">
+          <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V5l8-2v18M12 9h8v12M7 9h2M7 13h2M7 17h2M15 13h2M15 17h2"/></svg></div>
           <h3>Direito Empresarial</h3>
           <p class="ex">Orientação jurídica a empresas, da abertura e dos contratos à rotina do negócio.</p>
         </div>
-        <div class="area">
+        <div class="frente">
+          <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7M5 10v10h14V10"/><path d="M12 17c-2.5-1.6-3.5-2.6-3.5-4a2 2 0 0 1 3.5-1.2A2 2 0 0 1 15.5 13c0 1.4-1 2.4-3.5 4z"/></svg></div>
           <h3>Direito de Família</h3>
           <p class="ex">Divórcio, guarda, pensão alimentícia, inventário e outras questões familiares.</p>
         </div>
@@ -307,65 +328,117 @@ footer p { margin: 0 0 8px; }
     </div>
   </section>
 
-  <section class="office" id="escritorio">
-    <div class="wrap">
-      <div class="office-text">
-        <h2>O escritório</h2>
-        <p class="ex">Texto de apresentação ainda não enviado. Aqui entram a história do escritório, a formação dos advogados e a forma de trabalhar, em tom sóbrio e informativo.</p>
+  <section class="areia" id="escritorio">
+    <div class="wrap escritorio">
+      <div>
+        <div class="olho">O escritório</div>
+        <h2>Quem atende você</h2>
+        <p class="ex" style="margin-top:20px">Texto de apresentação ainda não enviado. Aqui entram a história do escritório, a formação dos advogados e a forma de trabalhar, em tom sóbrio e informativo.</p>
         <p class="ex">Exemplo: o escritório orienta pessoas e empresas em Boa Vista, explicando em linguagem simples cada etapa do caso.</p>
       </div>
-      <ul class="facts">
-        <li><strong>Boa Vista, Roraima</strong><span>Sede na Avenida Presidente Castelo Branco, bairro São Vicente</span></li>
-        <li><strong>Esferas administrativa e judicial</strong><span>Orientação antes, durante e fora do processo</span></li>
-        <li><strong>Segunda a sexta</strong><span>Atendimento das 8h às 18h</span></li>
+      <ul class="checks">
+        <li><b>Boa Vista, Roraima</b><span>Sede na Avenida Presidente Castelo Branco, bairro São Vicente</span></li>
+        <li><b>Esferas administrativa e judicial</b><span>Orientação antes, durante e fora do processo</span></li>
+        <li><b>Segunda a sexta</b><span>Atendimento das 8h às 18h</span></li>
       </ul>
     </div>
   </section>
 
   <section id="atendimento">
     <div class="wrap">
-      <h2>Como é o primeiro atendimento</h2>
-      <ol class="steps">
-        <li><h3>Contato</h3><p class="ex">Você fala com o escritório por telefone, WhatsApp ou pessoalmente e conta, em poucas palavras, do que precisa.</p></li>
-        <li><h3>Conversa inicial</h3><p class="ex">Marcamos um horário para entender o caso com calma e ver os documentos que você já tem.</p></li>
-        <li><h3>Orientação</h3><p class="ex">Você recebe a explicação dos caminhos jurídicos possíveis e decide como seguir.</p></li>
+      <div class="cab">
+        <div class="olho">Atendimento</div>
+        <h2>Como é o primeiro atendimento</h2>
+      </div>
+      <ol class="processo">
+        <li><b>1</b><h3>Contato</h3><p class="ex">Você fala com o escritório por telefone, WhatsApp ou pessoalmente e conta, em poucas palavras, do que precisa.</p></li>
+        <li><b>2</b><h3>Conversa inicial</h3><p class="ex">Marcamos um horário para entender o caso com calma e ver os documentos que você já tem.</p></li>
+        <li><b>3</b><h3>Orientação</h3><p class="ex">Você recebe a explicação dos caminhos jurídicos possíveis e decide como seguir.</p></li>
       </ol>
     </div>
   </section>
 
-  <section class="contact" id="contato">
-    <div class="wrap">
-      <h2>Onde estamos</h2>
-      <div class="cols">
-        <dl class="col">
-          <dt>Endereço</dt>
-          <dd>Av. Presidente Castelo Branco, <span class="ex">nº a confirmar</span><br>Bairro São Vicente<br>Boa Vista, Roraima</dd>
-          <dt>Horário</dt>
-          <dd>Segunda a sexta, das 8h às 18h</dd>
-        </dl>
-        <dl class="col">
-          <dt>Telefone e WhatsApp</dt>
-          <dd><a class="tel" href="tel:+5595981010825">(95) 98101-0825</a></dd>
-          <dt>E-mail</dt>
-          <dd class="ex">contato@exemplo.adv.br</dd>
-        </dl>
-        <div class="col acts">
-          <a class="btn solid" href="https://wa.me/5595981010825?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20o%20atendimento%20do%20escrit%C3%B3rio." target="_blank" rel="noopener">Falar pelo WhatsApp</a>
-          <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Av.+Presidente+Castelo+Branco%2C+S%C3%A3o+Vicente%2C+Boa+Vista+-+RR" target="_blank" rel="noopener">Ver no mapa</a>
-          <p class="note">O mapa mostra a avenida e o bairro. O ponto exato será ajustado quando o número for confirmado.</p>
-        </div>
+  <section class="areia" id="duvidas">
+    <div class="wrap faq">
+      <div>
+        <div class="olho">Dúvidas frequentes</div>
+        <h2>O que costumam perguntar</h2>
+      </div>
+      <div>
+        <details>
+          <summary>Como marco o primeiro atendimento?</summary>
+          <p>Pelo telefone ou WhatsApp (95) 98101-0825, de segunda a sexta, das 8h às 18h, ou pessoalmente no escritório.</p>
+        </details>
+        <details>
+          <summary>Que documentos devo levar?</summary>
+          <p class="ex">Documento de identificação e tudo o que tiver relação com o caso, como contratos, comprovantes e mensagens. O escritório informa o que mais for necessário na conversa inicial.</p>
+        </details>
+        <details>
+          <summary>Como são combinados os honorários?</summary>
+          <p class="ex">Os honorários são combinados por escrito, no início do atendimento contratado, conforme o Código de Ética e Disciplina da OAB.</p>
+        </details>
       </div>
     </div>
   </section>
+
+  <div class="cta dark" id="contato">
+    <div class="wrap">
+      <h2>Fale com o escritório</h2>
+      <p>Conte em poucas palavras do que você precisa. O retorno acontece em horário de atendimento.</p>
+      <div class="acoes">
+        <a class="btn btn-tinta" href="https://wa.me/5595981010825?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20o%20atendimento%20do%20escrit%C3%B3rio." target="_blank" rel="noopener">Falar pelo WhatsApp</a>
+        <a class="btn btn-linha" href="tel:+5595981010825">Ligar (95) 98101-0825</a>
+      </div>
+    </div>
+  </div>
 </main>
 
-<footer>
+<footer class="dark">
   <div class="wrap">
-    <p>Déborah Aquino Advogados Associados, <span class="ex">OAB/RR nº 000</span></p>
-    <p>Este site tem caráter exclusivamente informativo, conforme o Provimento nº 205/2021 do Conselho Federal da OAB.</p>
-    <p>Protótipo de site, sem vínculo oficial com o escritório.</p>
+    <div>
+      <a class="marca" href="#inicio">Déborah Aquino<small>Advogados Associados</small></a>
+      <p style="margin-top:14px;max-width:32ch">Escritório de advocacia em Boa Vista, Roraima.</p>
+    </div>
+    <div>
+      <h4>Áreas de atuação</h4>
+      <a href="#areas">Trabalho</a><a href="#areas">Civil</a><a href="#areas">Consumidor</a>
+      <a href="#areas">Penal</a><a href="#areas">Empresarial</a><a href="#areas">Família</a>
+    </div>
+    <div>
+      <h4>Contato</h4>
+      <a href="tel:+5595981010825">(95) 98101-0825</a>
+      <a href="https://wa.me/5595981010825" target="_blank" rel="noopener">WhatsApp</a>
+      <span class="ex">contato@exemplo.adv.br</span>
+    </div>
+    <div>
+      <h4>Onde estamos</h4>
+      <p>Av. Presidente Castelo Branco, <span class="ex">nº a confirmar</span><br>Bairro São Vicente<br>Boa Vista, Roraima</p>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Av.+Presidente+Castelo+Branco%2C+S%C3%A3o+Vicente%2C+Boa+Vista+-+RR" target="_blank" rel="noopener" style="margin-top:8px;text-decoration:underline">Ver no mapa</a>
+      <p class="small" style="margin-top:8px">Segunda a sexta, das 8h às 18h</p>
+    </div>
+    <div class="rt">
+      <p>Déborah Aquino Advogados Associados, <span class="ex">OAB/RR nº 000</span></p>
+      <p>Este site tem caráter exclusivamente informativo, conforme o Provimento nº 205/2021 do Conselho Federal da OAB.</p>
+      <p>Protótipo de site, sem vínculo oficial com o escritório.</p>
+    </div>
   </div>
 </footer>
 
+<a class="btn btn-zap zap-fixo" href="https://wa.me/5595981010825" target="_blank" rel="noopener">Falar pelo WhatsApp</a>
+
+<script>
+(function(){
+  var b=document.getElementById('burger'),m=document.getElementById('menu');
+  if(!b||!m)return;
+  b.addEventListener('click',function(){
+    var o=m.className.indexOf('aberto')>-1;
+    m.className=o?'menu':'menu aberto';
+    b.setAttribute('aria-expanded',o?'false':'true');
+  });
+  m.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){m.className='menu';b.setAttribute('aria-expanded','false');}
+  });
+})();
+</script>
 </body>
 </html>
