@@ -3,7 +3,7 @@
   PROTÓTIPO EM UM ÚNICO ARQUIVO, no mesmo padrão do protótipo da ARCA (estrutura, tokens e componentes).
   Abra com dois cliques no navegador. Funciona em navegadores de 2017 em diante.
 
-  O QUE AINDA PRECISA SER TROCADO (tudo marcado no site com fundo rosado e sublinhado pontilhado, class="ex"):
+  O QUE AINDA PRECISA SER TROCADO (tudo marcado no site com fundo amarelo e sublinhado pontilhado, class="ex"):
    1. Apresentação do escritório (seção "O escritório").
    2. Número do endereço na Av. Presidente Castelo Branco.
    3. E-mail de contato.
@@ -29,7 +29,7 @@
 <meta property="og:title" content="Déborah Aquino Advogados Associados · Boa Vista, Roraima">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#14231f">
+<meta name="theme-color" content="#111111">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -38,25 +38,26 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LegalService", "name": "Déborah Aquino Advogados Associados", "url": "https://exemplo.com.br", "telephone": "+55 95 98101-0825", "address": {"@type": "PostalAddress", "streetAddress": "Av. Presidente Castelo Branco", "addressLocality": "Boa Vista", "addressRegion": "RR", "addressCountry": "BR"}, "areaServed": {"@type": "State", "name": "Roraima"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:00", "closes": "18:00"}]}</script>
 <style>
 :root{
-  --ipe:#9B3F67;       /* rosa de ipê: ação principal e destaque */
-  --ipe-dk:#82335A;
-  --ipe-cl:#E7A9C4;    /* ipê claro, para fundo escuro */
-  --tinta:#14231F;     /* texto e fundos escuros (verde quase preto) */
-  --tinta-2:#1E3B34;
-  --papel:#F2F4EF;     /* fundo */
-  --areia:#E4E9E2;
-  --linha:rgba(20,35,31,.12);
-  --linha-f:rgba(20,35,31,.22);
-  --cinza:#5A6762;
-  --cinza-2:#46524D;
-  --zap:#1C8C4E;
-  --marca-ex:#F6E4EC;  /* fundo do texto de exemplo */
+  --realce:#111111;    /* destaque: preto, como o monograma da logo */
+  --realce-dk:#000000;
+  --realce-cl:#D4D4D4; /* destaque sobre fundo escuro */
+  --tinta:#111111;     /* texto e fundos escuros */
+  --tinta-2:#1C1C1C;
+  --papel:#F5F5F5;     /* fundo */
+  --areia:#E8E8E8;
+  --linha:rgba(17,17,17,.13);
+  --linha-f:rgba(17,17,17,.24);
+  --cinza:#5C5C5C;
+  --cinza-2:#444444;
+  --zap:#111111;
+  --marca-ex:#FFF0B3;  /* amarelo de rascunho: marca o texto de exemplo (some quando o site for final) */
+  --marca-ex-linha:#8A6D00;
   --r-s:6px; --r-m:12px; --r-l:22px;
   --max:1200px;
   --ease:cubic-bezier(.25,0,.3,1);
-  --sh-1:0 1px 2px -1px rgba(20,35,31,.10),0 2px 6px -2px rgba(20,35,31,.08);
-  --sh-2:0 3px 5px -2px rgba(20,35,31,.08),0 8px 16px -6px rgba(20,35,31,.14);
-  --sh-3:0 -1px 3px 0 rgba(20,35,31,.04),0 4px 8px -2px rgba(20,35,31,.08),0 16px 34px -8px rgba(20,35,31,.20);
+  --sh-1:0 1px 2px -1px rgba(17,17,17,.10),0 2px 6px -2px rgba(17,17,17,.08);
+  --sh-2:0 3px 5px -2px rgba(17,17,17,.08),0 8px 16px -6px rgba(17,17,17,.14);
+  --sh-3:0 -1px 3px 0 rgba(17,17,17,.04),0 4px 8px -2px rgba(17,17,17,.08),0 16px 34px -8px rgba(17,17,17,.20);
   --vidro-escuro:rgba(255,255,255,.07);
   --vidro-borda:rgba(255,255,255,.16);
   --fd:'Archivo',Georgia,'Times New Roman',serif;
@@ -68,9 +69,9 @@ body{margin:0;font-family:var(--f);font-size:17px;line-height:1.6;color:var(--ti
 img,svg{display:block;max-width:100%}
 a{color:inherit}
 button{font:inherit;color:inherit}
-:focus{outline:3px solid var(--ipe);outline-offset:2px}
+:focus{outline:3px solid var(--realce);outline-offset:2px}
 :focus:not(:focus-visible){outline:0}
-:focus-visible{outline:3px solid var(--ipe);outline-offset:2px;border-radius:2px}
+:focus-visible{outline:3px solid var(--realce);outline-offset:2px;border-radius:2px}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
 h1,h2,h3{font-family:var(--fd);font-weight:700;line-height:1.1;letter-spacing:-.01em;margin:0}
 h1{font-size:38px;font-size:clamp(2.2rem,5.2vw,4rem);font-weight:800}
@@ -81,21 +82,21 @@ p{margin:0}
 .small{font-size:.88rem}
 
 /* texto de exemplo: bem marcado para ser trocado */
-.ex{background:var(--marca-ex);text-decoration:underline dotted var(--ipe);text-underline-offset:4px;-webkit-text-decoration:underline dotted var(--ipe)}
+.ex{background:var(--marca-ex);text-decoration:underline dotted var(--marca-ex-linha);text-underline-offset:4px;-webkit-text-decoration:underline dotted var(--marca-ex-linha)}
 .dark .ex,.aviso .ex,footer .ex{color:var(--tinta);padding:0 4px;border-radius:3px}
-.aviso .ex{background:#fff}
+.aviso .ex{background:#fff;color:#111}
 
-.olho{display:inline-flex;align-items:center;font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ipe);margin-bottom:16px}
+.olho{display:inline-flex;align-items:center;font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--realce);margin-bottom:16px}
 .olho:before{content:"";width:22px;height:2px;margin-right:10px;background:currentColor}
-.dark .olho{color:var(--ipe-cl)}
+.dark .olho{color:var(--realce-cl)}
 
-.aviso{background:var(--ipe);color:#fff;font-size:.82rem;text-align:center;padding:7px 14px}
+.aviso{background:#F2C94C;color:#111;font-size:.82rem;text-align:center;padding:7px 14px}
 .aviso b{font-weight:700}
 
 /* topo */
-header.topo{position:-webkit-sticky;position:sticky;top:0;z-index:40;background:rgba(242,244,239,.96);border-bottom:1px solid var(--linha)}
+header.topo{position:-webkit-sticky;position:sticky;top:0;z-index:40;background:rgba(245,245,245,.96);border-bottom:1px solid var(--linha)}
 @supports ((-webkit-backdrop-filter:blur(1px)) or (backdrop-filter:blur(1px))){
-  header.topo{background:rgba(242,244,239,.72);-webkit-backdrop-filter:blur(16px) saturate(160%);backdrop-filter:blur(16px) saturate(160%)}
+  header.topo{background:rgba(245,245,245,.72);-webkit-backdrop-filter:blur(16px) saturate(160%);backdrop-filter:blur(16px) saturate(160%)}
 }
 .topo .wrap{display:flex;align-items:center;min-height:68px}
 .marca{text-decoration:none;font-family:var(--fd);font-weight:800;font-size:1.12rem;line-height:1.1}
@@ -111,28 +112,30 @@ nav.menu a.btn{display:flex;margin-top:16px;border-bottom:0;color:#fff}
 
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;border:0;cursor:pointer;text-decoration:none;font-weight:600;padding:12px 22px;border-radius:999px;font-size:.98rem;line-height:1.2;text-align:center}
 .btn:active{-webkit-transform:translateY(1px);transform:translateY(1px)}
-.btn-ipe{background:var(--ipe);color:#fff;box-shadow:0 6px 18px -8px rgba(155,63,103,.7)}
-.btn-ipe:hover{background:var(--ipe-dk)}
+.btn-principal{background:var(--realce);color:#fff;box-shadow:0 6px 18px -8px rgba(17,17,17,.45)}
+.btn-principal:hover{background:#333}
+.dark .btn-principal{background:#fff;color:#111;box-shadow:none}
+.dark .btn-principal:hover{background:#E8E8E8}
 .btn-tinta{background:var(--tinta);color:#fff}
 .btn-linha{background:transparent;border:1.5px solid currentColor}
 .btn-zap{background:var(--zap);color:#fff}
-.btn-zap:hover{background:#177A43}
+.btn-zap:hover{background:#333}
 
 /* abertura */
 .hero{background:var(--tinta);color:#fff;position:relative;overflow:hidden}
 .hero:before{content:"";position:absolute;left:0;right:0;top:0;bottom:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:32px 32px}
 .hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr);gap:36px;padding-top:48px;padding-bottom:48px;align-items:center}
 .hero h1{max-width:14ch}
-.hero .lead{color:#CBD4CF;margin-top:20px}
+.hero .lead{color:#D0D0D0;margin-top:20px}
 .hero .acoes{display:flex;flex-wrap:wrap;margin:28px -6px 0}
 .hero .acoes .btn{margin:0 6px 12px}
 .hero .btn-linha{color:#fff;background:rgba(255,255,255,.06)}
-.selos{display:flex;flex-wrap:wrap;margin:22px 0 0;padding:0;list-style:none;color:#CBD4CF;font-size:.9rem}
+.selos{display:flex;flex-wrap:wrap;margin:22px 0 0;padding:0;list-style:none;color:#D0D0D0;font-size:.9rem}
 .selos li{display:flex;align-items:center;margin:0 22px 10px 0}
-.selos li:before{content:"";width:8px;height:8px;margin-right:10px;border-radius:50%;background:var(--ipe-cl);box-shadow:0 0 0 4px rgba(231,169,196,.2)}
+.selos li:before{content:"";width:8px;height:8px;margin-right:10px;border-radius:50%;background:var(--realce-cl);box-shadow:0 0 0 4px rgba(255,255,255,.18)}
 .paisagem{border-radius:var(--r-l);overflow:hidden;background:var(--vidro-escuro);border:1px solid var(--vidro-borda)}
 .paisagem svg{width:100%;height:auto}
-.paisagem figcaption{padding:10px 16px 12px;font-size:.8rem;color:#A9B6B0}
+.paisagem figcaption{padding:10px 16px 12px;font-size:.8rem;color:#A8A8A8}
 .paisagem{margin:0}
 
 /* seções */
@@ -144,7 +147,7 @@ section{padding:60px 0}
 /* áreas */
 .frentes{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
 .frente{background:#fff;border:1px solid var(--linha);border-radius:var(--r-l);padding:24px 22px;box-shadow:var(--sh-1)}
-.frente .ic{width:46px;height:46px;border-radius:12px;background:rgba(155,63,103,.09);display:flex;align-items:center;justify-content:center;color:var(--ipe);margin-bottom:14px}
+.frente .ic{width:46px;height:46px;border-radius:12px;background:rgba(17,17,17,.07);display:flex;align-items:center;justify-content:center;color:var(--realce);margin-bottom:14px}
 .frente .ic svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 .frente h3{margin-bottom:8px}
 .frente p{color:var(--cinza);font-size:.95rem}
@@ -155,15 +158,15 @@ section{padding:60px 0}
 .checks{list-style:none;padding:0;margin:0}
 .checks li{padding:16px 0 16px 32px;position:relative;border-bottom:1px solid var(--linha-f)}
 .checks li:first-child{border-top:1px solid var(--linha-f)}
-.checks li:before{content:"";position:absolute;left:2px;top:26px;width:13px;height:7px;border-left:2.5px solid var(--ipe);border-bottom:2.5px solid var(--ipe);-webkit-transform:rotate(-45deg);transform:rotate(-45deg)}
+.checks li:before{content:"";position:absolute;left:2px;top:26px;width:13px;height:7px;border-left:2.5px solid var(--realce);border-bottom:2.5px solid var(--realce);-webkit-transform:rotate(-45deg);transform:rotate(-45deg)}
 .checks b{display:block;font-family:var(--fd);font-size:1.1rem;font-weight:700}
 .checks span{color:var(--cinza);font-size:.94rem}
 
 /* atendimento: sequência real, por isso numerada */
 .processo{display:grid;grid-template-columns:minmax(0,1fr);gap:0;margin:0;padding:0;list-style:none}
 .processo li{padding:22px 0 24px;border-top:2px solid var(--tinta);position:relative}
-.processo li:before{content:"";position:absolute;top:-7px;left:0;width:12px;height:12px;border-radius:50%;background:var(--ipe);box-shadow:0 0 0 4px var(--papel)}
-.processo b{display:block;font-family:var(--fd);font-weight:800;font-size:2rem;color:var(--ipe);line-height:1}
+.processo li:before{content:"";position:absolute;top:-7px;left:0;width:12px;height:12px;border-radius:50%;background:var(--realce);box-shadow:0 0 0 4px var(--papel)}
+.processo b{display:block;font-family:var(--fd);font-weight:800;font-size:2rem;color:var(--realce);line-height:1}
 .processo h3{margin:12px 0 8px}
 .processo p{font-size:.95rem;color:var(--cinza)}
 
@@ -172,21 +175,21 @@ section{padding:60px 0}
 .faq details{border-bottom:1px solid var(--linha-f)}
 .faq summary{list-style:none;cursor:pointer;padding:20px 40px 20px 0;font-weight:600;font-size:1.04rem;position:relative}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary:after{content:"+";position:absolute;right:6px;top:50%;margin-top:-16px;font-size:1.7rem;line-height:1;color:var(--ipe);font-weight:400}
+.faq summary:after{content:"+";position:absolute;right:6px;top:50%;margin-top:-16px;font-size:1.7rem;line-height:1;color:var(--realce);font-weight:400}
 .faq details[open] summary:after{content:"\2212"}
 .faq details p{padding:0 40px 22px 0;color:var(--cinza-2)}
 
 /* chamada */
-.cta{background:var(--ipe);color:#fff;padding:56px 0;position:relative;overflow:hidden}
+.cta{background:#fff;color:var(--tinta);border-top:1px solid var(--linha);padding:56px 0;position:relative;overflow:hidden}
 .cta .wrap{position:relative}
 .cta h2{max-width:20ch}
-.cta p{color:#F9E3EC;margin-top:12px;max-width:52ch}
+.cta p{color:var(--cinza);margin-top:12px;max-width:52ch}
 .cta .acoes{display:flex;flex-wrap:wrap;margin:26px -6px 0}
 .cta .acoes .btn{margin:0 6px 12px}
-.cta .btn-linha{color:#fff}
+.cta .btn-linha{color:var(--tinta)}
 
 /* rodapé */
-footer{background:var(--tinta);color:#A9B6B0;padding:52px 0 96px;font-size:.93rem}
+footer{background:var(--tinta);color:#A8A8A8;padding:52px 0 96px;font-size:.93rem}
 footer .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
 footer h4{color:#fff;margin:0 0 12px;font-size:.95rem;font-family:var(--fd)}
 footer a{text-decoration:none;display:block;padding:3px 0}
@@ -196,7 +199,7 @@ footer .rt{border-top:1px solid rgba(255,255,255,.12);margin-top:8px;padding-top
 footer .rt p+p{margin-top:6px}
 
 /* botão fixo de WhatsApp no celular */
-.zap-fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:50;box-shadow:0 10px 24px -8px rgba(0,0,0,.45)}
+.zap-fixo{border:1.5px solid rgba(255,255,255,.55);position:fixed;left:14px;right:14px;bottom:14px;z-index:50;box-shadow:0 10px 24px -8px rgba(0,0,0,.45)}
 
 /* único movimento: o sol sobe ao abrir a página */
 @media (prefers-reduced-motion:no-preference){
@@ -235,7 +238,7 @@ footer .rt p+p{margin-top:6px}
 </head>
 <body>
 
-<div class="aviso" role="note"><b>Protótipo de demonstração.</b> Os trechos com <span class="ex">fundo rosado e sublinhado pontilhado</span> são textos de exemplo, a trocar pelos do escritório.</div>
+<div class="aviso" role="note"><b>Protótipo de demonstração.</b> Os trechos com <span class="ex">fundo amarelo e sublinhado pontilhado</span> são textos de exemplo, a trocar pelos do escritório.</div>
 
 <header class="topo">
   <div class="wrap">
@@ -260,7 +263,7 @@ footer .rt p+p{margin-top:6px}
         <h1>Déborah Aquino Advogados Associados</h1>
         <p class="lead">Escritório de advocacia com atuação nas esferas administrativa e judicial, em seis áreas do Direito.</p>
         <div class="acoes">
-          <a class="btn btn-ipe" href="#contato">Falar com o escritório</a>
+          <a class="btn btn-principal" href="#contato">Falar com o escritório</a>
           <a class="btn btn-linha" href="#areas">Ver áreas de atuação</a>
         </div>
         <ul class="selos">
@@ -271,14 +274,14 @@ footer .rt p+p{margin-top:6px}
       <figure class="paisagem">
         <!-- Ilustração original: Monte Roraima (tepui) ao fundo e o lavrado com buritis -->
         <svg viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ilustração do Monte Roraima ao fundo e do lavrado com buritis">
-          <rect width="1200" height="600" fill="#1b332d"/>
-          <circle class="sol" cx="930" cy="250" r="56" fill="#e7b9cc" opacity=".55"/>
-          <path d="M0 400 L120 380 L170 250 L188 218 L470 210 L520 235 L560 360 L700 392 L760 350 L800 290 L815 262 L990 258 L1010 282 L1050 380 L1200 394 L1200 600 L0 600Z" fill="#2c5148"/>
-          <path d="M188 218 L470 210 L476 226 L194 234Z" fill="#3a6459"/>
-          <path d="M815 262 L990 258 L994 272 L819 276Z" fill="#3a6459"/>
-          <path d="M0 450 C200 428 380 458 600 442 C820 426 1000 450 1200 436 L1200 600 L0 600Z" fill="#3f6b55"/>
-          <path d="M0 520 C260 502 520 528 760 512 C960 498 1100 514 1200 508 L1200 600 L0 600Z" fill="#4f7d5c"/>
-          <g fill="none" stroke="#14231f" stroke-linecap="round">
+          <rect width="1200" height="600" fill="#1c1c1c"/>
+          <circle class="sol" cx="930" cy="250" r="56" fill="#d9d9d9" opacity=".55"/>
+          <path d="M0 400 L120 380 L170 250 L188 218 L470 210 L520 235 L560 360 L700 392 L760 350 L800 290 L815 262 L990 258 L1010 282 L1050 380 L1200 394 L1200 600 L0 600Z" fill="#2f2f2f"/>
+          <path d="M188 218 L470 210 L476 226 L194 234Z" fill="#454545"/>
+          <path d="M815 262 L990 258 L994 272 L819 276Z" fill="#454545"/>
+          <path d="M0 450 C200 428 380 458 600 442 C820 426 1000 450 1200 436 L1200 600 L0 600Z" fill="#3b3b3b"/>
+          <path d="M0 520 C260 502 520 528 760 512 C960 498 1100 514 1200 508 L1200 600 L0 600Z" fill="#525252"/>
+          <g fill="none" stroke="#111111" stroke-linecap="round">
             <g transform="translate(150 520) scale(1.2)"><path d="M0 0 L2 -90" stroke-width="6"/><path d="M2 -90 l-34 12 M2 -90 l-30 -12 M2 -90 l-12 -28 M2 -90 l14 -28 M2 -90 l32 -12 M2 -90 l34 10" stroke-width="3.5"/></g>
             <g transform="translate(235 528)"><path d="M0 0 L-2 -90" stroke-width="6"/><path d="M-2 -90 l-34 12 M-2 -90 l-30 -12 M-2 -90 l-12 -28 M-2 -90 l14 -28 M-2 -90 l32 -12 M-2 -90 l34 10" stroke-width="3.5"/></g>
             <g transform="translate(1040 524) scale(1.1)"><path d="M0 0 L3 -90" stroke-width="6"/><path d="M3 -90 l-34 12 M3 -90 l-30 -12 M3 -90 l-12 -28 M3 -90 l14 -28 M3 -90 l32 -12 M3 -90 l34 10" stroke-width="3.5"/></g>
@@ -385,7 +388,7 @@ footer .rt p+p{margin-top:6px}
     </div>
   </section>
 
-  <div class="cta dark" id="contato">
+  <div class="cta" id="contato">
     <div class="wrap">
       <h2>Fale com o escritório</h2>
       <p>Conte em poucas palavras do que você precisa. O retorno acontece em horário de atendimento.</p>
