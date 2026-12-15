@@ -4,13 +4,12 @@
   Abra com dois cliques no navegador. Funciona em navegadores de 2017 em diante.
 
   O QUE AINDA PRECISA SER TROCADO (tudo marcado no site com fundo amarelo e sublinhado pontilhado, class="ex"):
-   1. Lista de serviços e preços "a partir de" (confirmar com o salão).
-   2. Depoimentos: hoje são textos de exemplo. Trocar por avaliações reais do Google, com autorização.
+   1. Preços "a partir de" de cada serviço (confirmar com o salão).
+   2. Horário de abertura (o Google mostra fechamento às 19h) e formas de pagamento.
    3. Ano de fundação (a Folha BV de abril/2015 fala em 27 anos de mercado, por isso "desde 1988").
-   4. Horário de funcionamento (Google/Facebook indicam seg. a sáb., 8h às 19h).
-   5. Fotos do salão e da equipe (hoje são ilustrações). Pedir fotos reais em boa resolução.
-   6. Logotipo (hoje é um monograma provisório) e cores oficiais da marca.
-   7. Instagram e e-mail, se houver.
+   4. Fotos do salão e da equipe (hoje é uma ilustração). Pedir fotos reais em boa resolução.
+   5. Logotipo: hoje é redesenhado em texto (Miro cursivo + Beauty center). Pedir o arquivo original.
+  Já vieram das redes do salão: cores, serviços, telefones, e-mail, Instagram e avaliações do Google.
   Ao trocar um texto, apague também class="ex" daquele trecho.
 
   ANTES DE PUBLICAR:
@@ -23,33 +22,33 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Miro Beauty Center · Salão de beleza no Centro de Boa Vista (protótipo)</title>
-<meta name="description" content="Salão de beleza no Centro de Boa Vista, Roraima. Cabelo, coloração, tratamentos, unhas, maquiagem e produtos profissionais. Nota 4,7 no Google. Protótipo de site.">
+<meta name="description" content="Salão de beleza no Centro de Boa Vista, Roraima. Cabelo, unhas, podologia, maquiagem, Dia da Noiva, barbearia e espaço kids. Nota 4,7 no Google. Protótipo de site.">
 <meta property="og:description" content="Salão de beleza no Centro de Boa Vista, Roraima, com nota 4,7 no Google.">
 <meta name="robots" content="noindex, nofollow">
 <meta property="og:title" content="Miro Beauty Center · Boa Vista, Roraima">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#1C1718">
+<meta name="theme-color" content="#F5F1EA">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231C1718'/%3E%3Ctext x='32' y='45' text-anchor='middle' font-family='Georgia,serif' font-size='38' font-style='italic' fill='%23D8B48A'%3EM%3C/text%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Great+Vibes&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23FBFAF7'/%3E%3Ctext x='32' y='45' text-anchor='middle' font-family='Georgia,serif' font-size='40' font-style='italic' fill='%231A1716'%3EM%3C/text%3E%3C/svg%3E">
 <!-- No site real: dados do salão para o Google (BeautySalon). -->
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BeautySalon", "name": "Miro Beauty Center", "url": "https://exemplo.com.br", "telephone": "+55 95 99112-2929", "address": {"@type": "PostalAddress", "streetAddress": "R. Antônio Bitencourt, 87", "addressLocality": "Boa Vista", "addressRegion": "RR", "postalCode": "69301-290", "addressCountry": "BR"}, "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.7", "reviewCount": "607"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "08:00", "closes": "19:00"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BeautySalon", "name": "Miro Beauty Center", "url": "https://exemplo.com.br", "telephone": "+55 95 3224-1300", "email": "salaomirorr@hotmail.com", "sameAs": ["https://www.instagram.com/mirobeautycenter/"], "address": {"@type": "PostalAddress", "streetAddress": "R. Antônio Bitencourt, 87", "addressLocality": "Boa Vista", "addressRegion": "RR", "postalCode": "69301-290", "addressCountry": "BR"}, "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.7", "reviewCount": "607"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "08:00", "closes": "19:00"}]}</script>
 <style>
 :root{
-  /* paleta provisória: preto quente, rosé e champanhe (trocar pelas cores oficiais quando o salão mandar o logo) */
-  --realce:#1C1718;     /* preto quente: botões e fundos escuros */
-  --realce-dk:#130F10;
-  --realce-cl:#D8B48A;  /* champanhe, sobre fundo escuro */
-  --ouro:#B98D63;       /* rosé dourado: linhas, ícones e detalhes */
-  --ouro-tx:#8A5E3B;    /* rosé escuro, para texto sobre fundo claro (contraste AA) */
-  --rose:#F4E3DA;       /* rosa pó dos destaques */
-  --tinta:#1C1718;
-  --tinta-2:#2A2324;
-  --texto:#1B1617;
-  --papel:#FBF8F6;
-  --areia:#F5EEEA;
+  /* marca do salão (logo e capa do Facebook/Instagram): fundo claro, letra cursiva preta e dourado */
+  --realce:#1A1716;     /* preto do logo: botões e fundos escuros */
+  --realce-dk:#100E0D;
+  --realce-cl:#DCBB78;  /* dourado claro, sobre fundo escuro */
+  --ouro:#B8914A;       /* dourado: linhas, ícones e detalhes */
+  --ouro-tx:#86672C;    /* dourado escuro, para texto sobre fundo claro (contraste AA) */
+  --rose:#F3EAD8;       /* champanhe dos destaques */
+  --tinta:#1A1716;
+  --tinta-2:#2A2623;
+  --texto:#1A1716;
+  --papel:#FBFAF7;
+  --areia:#F4F0E8;
   --linha:rgba(28,23,24,.12);
   --linha-f:rgba(28,23,24,.22);
   --cinza:#5A5254;
@@ -62,6 +61,7 @@
   --ease:cubic-bezier(.25,0,.3,1);
   --sh-1:0 1px 2px -1px rgba(28,23,24,.10),0 2px 6px -2px rgba(28,23,24,.08);
   --sh-2:0 3px 5px -2px rgba(17,17,17,.08),0 8px 16px -6px rgba(17,17,17,.14);
+  --fs:'Great Vibes',cursive;
   --fd:'Cormorant Garamond',Georgia,'Times New Roman',serif;
   --f:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
 }
@@ -100,8 +100,12 @@ header.topo{position:-webkit-sticky;position:sticky;top:0;z-index:40;background:
 }
 .topo .wrap{display:flex;align-items:center;min-height:68px}
 .marca{display:flex;align-items:center;text-decoration:none;font-family:var(--fd);font-weight:600;font-size:1.45rem;line-height:1;color:var(--realce)}
-.mono{flex:none;width:42px;height:42px;border-radius:50%;background:var(--realce);color:var(--realce-cl);display:flex;align-items:center;justify-content:center;font-family:var(--fd);font-style:italic;font-size:1.6rem;margin-right:12px;box-shadow:0 0 0 1px var(--ouro) inset,0 0 0 3px var(--papel),0 0 0 4px var(--ouro)}
-.marca small{display:block;font-family:var(--f);font-weight:500;font-size:.58rem;letter-spacing:.34em;text-transform:uppercase;color:var(--cinza);margin-top:5px}
+/* logotipo redesenhado em texto a partir do logo do salão (Miro cursivo + Beauty center); trocar pelo arquivo original */
+.logo-miro{display:inline-flex;align-items:flex-end;font-family:var(--fs);font-weight:400;font-size:2.5rem;line-height:.9;color:var(--realce);position:relative;padding-top:4px}
+.logo-miro:before{content:"";position:absolute;left:.18em;top:0;width:.9em;height:.5em;border-top:2px solid var(--ouro);border-radius:50% 50% 0 0;transform:rotate(-8deg)}
+.logo-miro i{font-family:var(--f);font-style:normal;font-weight:500;font-size:.62rem;letter-spacing:.08em;color:var(--cinza);margin:0 0 4px 6px}
+footer .logo-miro{color:#fff}
+footer .logo-miro i{color:#C9BFB2}
 .burger{margin-left:auto;background:none;color:var(--realce);border:1.5px solid var(--realce);border-radius:999px;padding:8px 16px;font-weight:600;cursor:pointer}
 nav.menu{display:none;position:absolute;left:0;right:0;top:100%;background:var(--papel);border-bottom:1px solid var(--linha);padding:8px 20px 18px;box-shadow:var(--sh-2)}
 nav.menu.aberto{display:block}
@@ -119,22 +123,22 @@ nav.menu a.btn{display:flex;margin-top:16px;border-bottom:0;color:#fff}
 .btn-zap:hover{background:var(--tinta-2)}
 
 /* abertura */
-.hero{background:var(--tinta);color:#fff;position:relative;overflow:hidden}
-.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 85% 20%,rgba(216,180,138,.18),transparent 55%),radial-gradient(ellipse at 10% 100%,rgba(185,141,99,.14),transparent 50%)}
+.hero{background:#F5F1EA;color:var(--texto);position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 85% 10%,rgba(220,187,120,.25),transparent 55%),radial-gradient(ellipse at 0 100%,rgba(184,145,74,.12),transparent 50%)}
 .hero:after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,transparent,var(--ouro),transparent)}
 .hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr);gap:36px;padding-top:48px;padding-bottom:52px;align-items:center}
 .hero h1{max-width:13ch}
-.hero .lead{color:#DCD3CF;margin-top:20px}
+.hero .lead{color:var(--cinza);margin-top:20px}
 .hero .acoes{display:flex;flex-wrap:wrap;margin:28px -6px 0}
 .hero .acoes .btn{margin:0 6px 12px}
-.hero .btn-linha{color:#fff;background:rgba(255,255,255,.06)}
-.nota{display:inline-flex;align-items:center;gap:12px;margin-top:22px;padding:10px 16px;border-radius:14px;background:rgba(255,255,255,.06);border:1px solid rgba(216,180,138,.3)}
-.nota .num{font-family:var(--fd);font-size:2rem;font-weight:600;line-height:1;color:#fff}
-.estrelas{color:var(--realce-cl);letter-spacing:2px;font-size:1rem}
-.nota small{display:block;color:#CFC5C1;font-size:.82rem}
+.hero .btn-linha{color:var(--realce);background:rgba(255,255,255,.6)}
+.nota{display:inline-flex;align-items:center;gap:12px;margin-top:22px;padding:10px 16px;border-radius:14px;background:#fff;border:1px solid rgba(184,145,74,.35);box-shadow:var(--sh-1)}
+.nota .num{font-family:var(--fd);font-size:2rem;font-weight:600;line-height:1;color:var(--texto);font-variant-numeric:lining-nums}
+.estrelas{color:var(--ouro);letter-spacing:2px;font-size:1rem}
+.nota small{display:block;color:var(--cinza);font-size:.82rem}
 .cena{margin:0;position:relative;max-width:460px;justify-self:center;width:100%}
 .cena:before{content:"";position:absolute;left:18px;top:18px;right:-14px;bottom:-14px;border:1px solid var(--ouro);border-radius:200px 200px var(--r-l) var(--r-l)}
-.cena .arco{position:relative;border-radius:200px 200px var(--r-l) var(--r-l);overflow:hidden;background:linear-gradient(170deg,#3A2E2C,#1F1819 60%);box-shadow:0 24px 48px -20px rgba(0,0,0,.6)}
+.cena .arco{position:relative;border-radius:200px 200px var(--r-l) var(--r-l);overflow:hidden;background:linear-gradient(170deg,#34302B,#191615 60%);box-shadow:0 24px 48px -20px rgba(0,0,0,.6)}
 .cena svg{width:100%;height:auto}
 .cena figcaption{position:absolute;left:16px;bottom:16px;background:rgba(19,15,16,.86);border-left:3px solid var(--ouro);padding:10px 16px;border-radius:8px;font-size:.86rem;color:#DCD3CF}
 .cena figcaption b{display:block;font-family:var(--fd);font-size:1.25rem;color:#fff}
@@ -170,7 +174,7 @@ section{padding:60px 0}
 .historia p+p{margin-top:14px}
 .numeros{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 .numeros div{background:#fff;border:1px solid var(--linha);border-radius:var(--r-l);padding:20px}
-.numeros b{display:block;font-family:var(--fd);font-size:2.4rem;font-weight:600;line-height:1;color:var(--ouro-tx)}
+.numeros b{font-variant-numeric:lining-nums;display:block;font-family:var(--fd);font-size:2.4rem;font-weight:600;line-height:1;color:var(--ouro-tx)}
 .numeros span{display:block;margin-top:6px;font-size:.9rem;color:var(--cinza)}
 
 /* depoimentos */
@@ -215,7 +219,6 @@ footer h4{color:#fff;margin:0 0 12px;font-size:1.1rem;font-family:var(--fd)}
 footer a{text-decoration:none;display:block;padding:3px 0}
 footer a:hover{color:#fff}
 footer .marca{color:#fff}
-footer .mono{box-shadow:0 0 0 1px var(--ouro) inset}
 footer .rt{border-top:1px solid rgba(216,180,138,.25);margin-top:8px;padding-top:20px;font-size:.84rem}
 footer .rt p+p{margin-top:6px}
 
@@ -277,7 +280,7 @@ footer .rt p+p{margin-top:6px}
 
 <header class="topo">
   <div class="wrap">
-    <a class="marca" href="#inicio"><span class="mono" aria-hidden="true">M</span><span>Miro<small>Beauty Center</small></span></a>
+    <a class="marca" href="#inicio" aria-label="Miro Beauty Center, voltar ao início"><span class="logo-miro">Miro<i>Beauty center</i></span></a>
     <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
     <nav class="menu" id="menu" aria-label="Principal">
       <a href="#servicos">Serviços</a>
@@ -292,12 +295,12 @@ footer .rt p+p{margin-top:6px}
 </header>
 
 <main>
-  <div class="hero dark" id="inicio">
+  <div class="hero" id="inicio">
     <div class="wrap">
       <div>
         <div class="olho">Salão de beleza no Centro de Boa Vista</div>
         <h1>Miro <em>Beauty Center</em></h1>
-        <p class="lead">Cabelo, coloração, tratamentos, unhas e maquiagem com a experiência de quem cuida da beleza de Boa Vista há décadas. Agende pelo WhatsApp em poucos toques.</p>
+        <p class="lead">Beleza, cuidado e experiência para toda a família: cabelo, unhas, maquiagem, Dia da Noiva, barbearia e espaço kids, num só lugar no Centro. Agende pelo WhatsApp em poucos toques.</p>
         <div class="acoes">
           <a class="btn btn-principal" href="https://wa.me/5595991122929?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
           <a class="btn btn-linha" href="#servicos">Ver serviços</a>
@@ -312,9 +315,9 @@ footer .rt p+p{margin-top:6px}
         <div class="arco">
           <svg viewBox="0 0 460 560" aria-hidden="true">
             <defs>
-              <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E9CBA6"/><stop offset="1" stop-color="#A9764F"/></linearGradient>
+              <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EBD39C"/><stop offset="1" stop-color="#A9823E"/></linearGradient>
             </defs>
-            <circle cx="330" cy="140" r="120" fill="#D8B48A" opacity=".08"/>
+            <circle cx="330" cy="140" r="120" fill="#DCBB78" opacity=".08"/>
             <path class="fio" d="M120 40c90 60 40 160 120 220s150 40 120 150-120 110-170 150" fill="none" stroke="url(#g1)" stroke-width="3" stroke-linecap="round"/>
             <path class="fio" d="M150 30c80 70 30 170 110 230s140 60 105 160-110 100-150 140" fill="none" stroke="url(#g1)" stroke-width="1.6" stroke-linecap="round" opacity=".7"/>
             <path class="fio" d="M95 60c95 55 55 150 130 215s160 30 135 140-130 115-185 135" fill="none" stroke="url(#g1)" stroke-width="1.2" stroke-linecap="round" opacity=".5"/>
@@ -329,50 +332,51 @@ footer .rt p+p{margin-top:6px}
     <div class="wrap">
       <div class="cab">
         <div class="olho">Serviços</div>
-        <h2>Tudo para você sair <em>renovada</em></h2>
+        <h2>Beleza para <em>toda a família</em></h2>
         <p class="lead">Escolha o serviço e chame no WhatsApp. A equipe confirma o horário e o valor final de acordo com o seu cabelo.</p>
       </div>
       <div class="servicos">
         <div class="servico">
           <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="18" r="3"/><circle cx="18" cy="18" r="3"/><path d="M8 16L19 3M16 16L5 3"/></svg></div>
-          <h3>Corte e escova</h3>
-          <p>Cortes femininos e masculinos, escova e finalização.</p>
+          <h3>Cabelo</h3>
+          <p>Corte feminino e masculino, escova, penteados e finalização.</p>
           <ul class="ex"><li><span>Corte feminino</span><span>a partir de R$ 00</span></li><li><span>Escova</span><span>a partir de R$ 00</span></li></ul>
-          <a class="mais" href="https://wa.me/5595991122929?text=Ol%C3%A1%21%20Quero%20agendar%20corte%20ou%20escova." target="_blank" rel="noopener">Agendar</a>
-        </div>
-        <div class="servico">
-          <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10v5l-3 3v10h-4V11L7 8z"/><path d="M7 8h10"/></svg></div>
-          <h3>Coloração e mechas</h3>
-          <p>Tintura, luzes, mechas e correção de cor.</p>
-          <ul class="ex"><li><span>Coloração</span><span>a partir de R$ 00</span></li><li><span>Mechas</span><span>a partir de R$ 00</span></li></ul>
-          <a class="mais" href="https://wa.me/5595991122929?text=Ol%C3%A1%21%20Quero%20agendar%20colora%C3%A7%C3%A3o%20ou%20mechas." target="_blank" rel="noopener">Agendar</a>
+          <a class="mais" href="https://wa.me/5595991122929?text=Ol%C3%A1%21%20Quero%20agendar%20cabelo%20%28corte%20ou%20escova%29." target="_blank" rel="noopener">Agendar</a>
         </div>
         <div class="servico">
           <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c3 4 6 7 6 11a6 6 0 0 1-12 0c0-4 3-7 6-11z"/><path d="M9.5 14.5a2.5 2.5 0 0 0 2.5 2.5"/></svg></div>
-          <h3>Tratamentos</h3>
-          <p>Hidratação, reconstrução, progressiva e cronograma capilar.</p>
-          <ul class="ex"><li><span>Hidratação</span><span>a partir de R$ 00</span></li><li><span>Progressiva</span><span>a partir de R$ 00</span></li></ul>
-          <a class="mais" href="https://wa.me/5595991122929?text=Ol%C3%A1%21%20Quero%20agendar%20um%20tratamento%20capilar." target="_blank" rel="noopener">Agendar</a>
+          <h3>Coloração e tratamentos</h3>
+          <p>Coloração, mechas e tratamentos com Kérastase e L’Oréal.</p>
+          <ul class="ex"><li><span>Coloração</span><span>a partir de R$ 00</span></li><li><span>Tratamento Kérastase</span><span>a partir de R$ 00</span></li></ul>
+          <a class="mais" href="https://wa.me/5595991122929?text=Ol%C3%A1%21%20Quero%20agendar%20colora%C3%A7%C3%A3o%20ou%20tratamento." target="_blank" rel="noopener">Agendar</a>
         </div>
         <div class="servico">
           <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21v-8a3 3 0 0 1 6 0v8"/><path d="M10 9V4a2 2 0 0 1 4 0v5"/></svg></div>
-          <h3>Unhas</h3>
-          <p>Manicure, pedicure e esmaltação em gel.</p>
-          <ul class="ex"><li><span>Mão e pé</span><span>a partir de R$ 00</span></li><li><span>Esmaltação em gel</span><span>a partir de R$ 00</span></li></ul>
-          <a class="mais" href="https://wa.me/5595991122929?text=Ol%C3%A1%21%20Quero%20agendar%20unhas." target="_blank" rel="noopener">Agendar</a>
+          <h3>Unhas e podologia</h3>
+          <p>Manicure, pedicure e terapia podal com podóloga.</p>
+          <ul class="ex"><li><span>Mão e pé</span><span>a partir de R$ 00</span></li><li><span>Podologia</span><span>a partir de R$ 00</span></li></ul>
+          <a class="mais" href="https://wa.me/5595991122929?text=Ol%C3%A1%21%20Quero%20agendar%20unhas%20ou%20podologia." target="_blank" rel="noopener">Agendar</a>
         </div>
         <div class="servico">
           <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12c3-4 6-6 9-6s6 2 9 6c-3 4-6 6-9 6s-6-2-9-6z"/><circle cx="12" cy="12" r="2.5"/></svg></div>
-          <h3>Maquiagem e sobrancelhas</h3>
-          <p>Maquiagem para eventos, design de sobrancelhas e noivas.</p>
-          <ul class="ex"><li><span>Maquiagem social</span><span>a partir de R$ 00</span></li><li><span>Design de sobrancelhas</span><span>a partir de R$ 00</span></li></ul>
-          <a class="mais" href="https://wa.me/5595991122929?text=Ol%C3%A1%21%20Quero%20agendar%20maquiagem%20ou%20sobrancelhas." target="_blank" rel="noopener">Agendar</a>
+          <h3>Maquiagem e Dia da Noiva</h3>
+          <p>Maquiagem para eventos e pacote completo para noivas e madrinhas: spa, estética, unhas e cabelo.</p>
+          <ul class="ex"><li><span>Maquiagem social</span><span>a partir de R$ 00</span></li><li><span>Dia da Noiva</span><span>a partir de R$ 00</span></li></ul>
+          <a class="mais" href="https://wa.me/5595991122929?text=Ol%C3%A1%21%20Quero%20saber%20sobre%20maquiagem%20ou%20Dia%20da%20Noiva." target="_blank" rel="noopener">Montar meu pacote</a>
         </div>
         <div class="servico">
-          <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 13H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg></div>
-          <h3>Produtos profissionais</h3>
-          <p>Shampoos, máscaras e finalizadores para manter o resultado em casa, com indicação da equipe.</p>
-          <a class="mais" href="https://wa.me/5595991122929?text=Ol%C3%A1%21%20Quero%20saber%20sobre%20os%20produtos%20do%20sal%C3%A3o." target="_blank" rel="noopener">Perguntar sobre produtos</a>
+          <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20L14 10M14 10l5-5 1 4-6 1z"/><path d="M7 17l-3-3"/></svg></div>
+          <h3>Barbearia e cortes infantis</h3>
+          <p>Barbearia com cortes, barba e espaço kids, com paciência para os pequenos desde o primeiro corte.</p>
+          <ul class="ex"><li><span>Corte masculino</span><span>a partir de R$ 00</span></li><li><span>Corte infantil</span><span>a partir de R$ 00</span></li></ul>
+          <a class="mais" href="https://wa.me/5595991122929?text=Ol%C3%A1%21%20Quero%20agendar%20na%20barbearia%20ou%20corte%20infantil." target="_blank" rel="noopener">Agendar</a>
+        </div>
+        <div class="servico">
+          <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21c-4 0-7-3-7-7V9a1.5 1.5 0 0 1 3 0v3M8 12V6a1.5 1.5 0 0 1 3 0v6M11 12V5a1.5 1.5 0 0 1 3 0v7M14 12V7a1.5 1.5 0 0 1 3 0v7c0 4-3 7-5 7"/></svg></div>
+          <h3>Massagem e estética</h3>
+          <p>Massagem e cuidados de estética para relaxar enquanto cuida da beleza.</p>
+          <ul class="ex"><li><span>Massagem relaxante</span><span>a partir de R$ 00</span></li></ul>
+          <a class="mais" href="https://wa.me/5595991122929?text=Ol%C3%A1%21%20Quero%20agendar%20massagem%20ou%20est%C3%A9tica." target="_blank" rel="noopener">Agendar</a>
         </div>
       </div>
       <p class="obs">Valores de referência. O preço final depende do comprimento e do volume do cabelo.</p>
@@ -386,14 +390,14 @@ footer .rt p+p{margin-top:6px}
       <div>
         <div class="olho">O salão</div>
         <h2>Uma história com <em>Boa Vista</em></h2>
-        <p class="lead" style="margin-top:20px">O nome Miro é conhecido na beleza de Boa Vista há décadas. O salão nasceu com o cabeleireiro Miro Braz e cresceu com a cidade, formando profissionais em cursos e oficinas e trazendo produtos profissionais para o Centro.</p>
-        <p class="ex">Exemplo: hoje o Miro Beauty Center reúne cabelo, unhas, maquiagem e tratamentos num só lugar, na Rua Antônio Bitencourt, com a mesma atenção de sempre.</p>
+        <p class="lead" style="margin-top:20px">O nome Miro é conhecido na beleza de Boa Vista há décadas. O salão nasceu com o cabeleireiro Miro Braz e cresceu com a cidade, formando profissionais em cursos e oficinas.</p>
+        <p class="lead" style="margin-top:14px">Hoje o Miro Beauty Center reúne salão, barbearia, unhas, podologia, maquiagem, massagem e espaço kids na Rua Antônio Bitencourt, com produtos Kérastase e L’Oréal, estacionamento subterrâneo e acesso por elevador.</p>
       </div>
       <div class="numeros">
-        <div><b><span class="ex">1988</span></b><span>No mercado de Boa Vista desde</span></div>
+        <div><b><i class="ex" style="font-style:normal">1988</i></b><span>No mercado de Boa Vista desde</span></div>
         <div><b>4,7</b><span>Nota no Google</span></div>
         <div><b>607</b><span>Avaliações de clientes</span></div>
-        <div><b>Centro</b><span>Fácil de chegar, perto de tudo</span></div>
+        <div><b>15 mil</b><span>Seguidores no Instagram</span></div>
       </div>
     </div>
   </section>
@@ -403,12 +407,13 @@ footer .rt p+p{margin-top:6px}
       <div class="cab">
         <div class="olho">Avaliações</div>
         <h2>Quem vem, <em>volta</em></h2>
-        <p class="lead">Nota 4,7 com 607 avaliações no Google. Alguns comentários:</p>
+        <p class="lead">Nota 4,7 com 607 avaliações no Google. Alguns comentários de clientes:</p>
+        <!-- Avaliações públicas do Google Maps (dez/2026). Antes de publicar, confirmar com o salão. -->
       </div>
       <div class="depos">
-        <figure class="depo"><div class="estrelas" aria-label="5 estrelas">★★★★★</div><blockquote class="ex">Atendimento excelente, saí com o cabelo exatamente como eu queria.</blockquote><figcaption><b class="ex">Cliente</b> · avaliação no Google</figcaption></figure>
-        <figure class="depo"><div class="estrelas" aria-label="5 estrelas">★★★★★</div><blockquote class="ex">Salão tradicional, equipe caprichosa e ambiente agradável. Recomendo.</blockquote><figcaption><b class="ex">Cliente</b> · avaliação no Google</figcaption></figure>
-        <figure class="depo"><div class="estrelas" aria-label="5 estrelas">★★★★★</div><blockquote class="ex">Faço minhas unhas e a hidratação aqui há anos. Sempre pontuais.</blockquote><figcaption><b class="ex">Cliente</b> · avaliação no Google</figcaption></figure>
+        <figure class="depo"><div class="estrelas" aria-label="5 estrelas">★★★★★</div><blockquote>Fizemos o primeiro corte de cabelo do meu filho de 5 meses. Rayan nos atendeu com muito carinho e paciência. Indico mil vezes!</blockquote><figcaption><b>Jessyca C.</b> · avaliação no Google</figcaption></figure>
+        <figure class="depo"><div class="estrelas" aria-label="5 estrelas">★★★★★</div><blockquote>Rayan atendeu meu filho e o atendimento foi sensacional, corte perfeito e soube como agir com criança de uma forma impecável.</blockquote><figcaption><b>Rafael J.</b> · avaliação no Google</figcaption></figure>
+        <figure class="depo"><div class="estrelas" aria-label="5 estrelas">★★★★★</div><blockquote>Todos são acolhedores e o espaço oferece serviços de cabelo, massagem, unha etc.</blockquote><figcaption><b>Cliente</b> · avaliação no Google</figcaption></figure>
       </div>
     </div>
   </section>
@@ -443,12 +448,20 @@ footer .rt p+p{margin-top:6px}
           <p class="ex">O ideal é agendar pelo WhatsApp para garantir o horário. Quando há agenda livre, a equipe também atende quem chega.</p>
         </details>
         <details>
+          <summary>Tem estacionamento?</summary>
+          <p>Sim. O salão tem estacionamento subterrâneo, com acesso por escada ou elevador.</p>
+        </details>
+        <details>
+          <summary>Vocês cortam cabelo de criança?</summary>
+          <p>Sim. Temos espaço kids e profissionais acostumados a atender crianças, inclusive no primeiro corte do bebê.</p>
+        </details>
+        <details>
           <summary>Quais formas de pagamento vocês aceitam?</summary>
           <p class="ex">Pix, cartão de débito e crédito e dinheiro.</p>
         </details>
         <details>
           <summary>Vocês atendem noivas e eventos?</summary>
-          <p class="ex">Sim. Chame no WhatsApp com a data do evento para montar o pacote de cabelo e maquiagem.</p>
+          <p>Sim. O Dia da Noiva tem atendimento exclusivo para noivas e madrinhas, com spa, estética, unhas, cabelo e maquiagem. Chame no WhatsApp com a data do casamento.</p>
         </details>
       </div>
     </div>
@@ -462,7 +475,7 @@ footer .rt p+p{margin-top:6px}
         <p>Chame no WhatsApp ou ligue. Estamos no Centro de Boa Vista, na Rua Antônio Bitencourt, 87.</p>
         <div class="acoes">
           <a class="btn btn-principal" href="https://wa.me/5595991122929?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
-          <a class="btn btn-linha" href="tel:+5595991122929">Ligar (95) 99112-2929</a>
+          <a class="btn btn-linha" href="tel:+559532241300">Ligar (95) 3224-1300</a>
         </div>
       </div>
       <figure class="mapa">
@@ -476,20 +489,21 @@ footer .rt p+p{margin-top:6px}
 <footer class="dark">
   <div class="wrap">
     <div>
-      <a class="marca" href="#inicio"><span class="mono" aria-hidden="true">M</span><span>Miro<small style="color:#B9AFAC">Beauty Center</small></span></a>
+      <a class="marca" href="#inicio" aria-label="Miro Beauty Center, voltar ao início"><span class="logo-miro">Miro<i>Beauty center</i></span></a>
       <p style="margin-top:14px;max-width:32ch">Salão de beleza no Centro de Boa Vista, Roraima.</p>
     </div>
     <div>
       <h4>Serviços</h4>
-      <a href="#servicos">Corte e escova</a><a href="#servicos">Coloração</a><a href="#servicos">Tratamentos</a>
-      <a href="#servicos">Unhas</a><a href="#servicos">Maquiagem</a>
+      <a href="#servicos">Cabelo</a><a href="#servicos">Coloração e tratamentos</a><a href="#servicos">Unhas e podologia</a>
+      <a href="#servicos">Dia da Noiva</a><a href="#servicos">Barbearia e kids</a>
     </div>
     <div>
       <h4>Contato</h4>
-      <a href="tel:+5595991122929">(95) 99112-2929</a>
-      <a href="https://wa.me/5595991122929" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="tel:+559532241300">(95) 3224-1300</a>
+      <a href="https://wa.me/5595991122929" target="_blank" rel="noopener">WhatsApp (95) 99112-2929</a>
+      <a href="mailto:salaomirorr@hotmail.com">salaomirorr@hotmail.com</a>
+      <a href="https://www.instagram.com/mirobeautycenter/" target="_blank" rel="noopener">Instagram @mirobeautycenter</a>
       <a href="https://www.facebook.com/profile.php?id=100080194177864" target="_blank" rel="noopener">Facebook</a>
-      <span class="ex">@instagram</span>
     </div>
     <div>
       <h4>Onde estamos</h4>
