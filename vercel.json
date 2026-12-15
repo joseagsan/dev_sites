@@ -1,5 +1,5 @@
 {
-  "cleanUrls": true,
+  "rewrites": [{ "source": "/", "destination": "/prototipo-site-deborah-aquino.html" }],
   "headers": [
     {
       "source": "/(.*)",
