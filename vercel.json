@@ -1,12 +1,30 @@
 {
-  "rewrites": [{ "source": "/", "destination": "/prototipo-site-deborah-aquino.html" }],
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/prototipo-site-deborah-aquino.html"
+    },
+    {
+      "source": "/medtrab",
+      "destination": "/prototipo-site-medtrab.html"
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Robots-Tag", "value": "noindex, nofollow" },
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
       ]
     }
   ]

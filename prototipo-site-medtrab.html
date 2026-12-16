@@ -4,13 +4,17 @@
   Abra com dois cliques no navegador. Não precisa de internet. Usa só fontes do aparelho.
   Funciona em celulares e navegadores de 2017 em diante.
 
-  DADOS REAIS (informados pelo cliente a partir de uma busca no Google Maps de 15/12; não foram
-  encontrados em outra fonte pública, então confirme com a clínica):
-   - Nome: Clínica Medtrab · Bairro: Centro, Boa Vista/RR · Telefone: (95) 99161-0303
+  DADOS REAIS USADOS (Google Maps, busca de 15/12/2026, e página pública da clínica no Facebook, "Medtrab Roraima"):
+   - Clínica Medtrab · Medicina e segurança do trabalho · nota 4,6 com 111 avaliações no Google.
+   - Av. Dr. Sílvio Lofego Botelho, Centro, Boa Vista/RR, 69301-085 (número a confirmar).
+   - Celular (95) 99161-0303 (Google) e fixo (95) 3224-6659 (Facebook).
+   - Horário: segunda a sexta, 8h às 12h e 14h às 17h (Facebook).
+   - Serviços citados nas publicações: exames ocupacionais, PCMSO, adequação às NRs, raio X para
+     funcionários de empresas e fisioterapia pélvica.
 
   TEXTOS DE EXEMPLO (marcados no site com fundo amarelo e sublinhado pontilhado, class="ex"):
-   1. Rua e número, horário de atendimento e e-mail.
-   2. Lista de serviços, passos do atendimento e perguntas frequentes.
+   1. Número do endereço e e-mail. Confirmar se o celular é WhatsApp.
+   2. Descrição dos serviços, passos do atendimento e respostas das perguntas frequentes.
    3. Nome do médico responsável técnico e número do CRM (rodapé).
    4. Logotipo: hoje é um ícone provisório (cruz), trocar pelo logotipo real.
   Ao trocar um texto, apague também class="ex" daquele trecho.
@@ -42,7 +46,7 @@
 <meta name="theme-color" content="#0E2A33">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230F6B73'/%3E%3Cpath d='M13 7h6v6h6v6h-6v6h-6v-6H7v-6h6z' fill='%23fff'/%3E%3C/svg%3E">
 <!-- No site real: dados da clínica para o Google (MedicalBusiness), com endereço completo, horário e CNPJ. -->
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MedicalBusiness", "name": "Clínica Medtrab", "url": "https://exemplo.com.br", "telephone": "+55 95 99161-0303", "medicalSpecialty": "Occupational", "address": {"@type": "PostalAddress", "addressLocality": "Boa Vista", "addressRegion": "RR", "addressCountry": "BR", "streetAddress": "Centro"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MedicalBusiness", "name": "Clínica Medtrab", "url": "https://exemplo.com.br", "telephone": "+55 95 3224-6659", "medicalSpecialty": "Occupational", "address": {"@type": "PostalAddress", "streetAddress": "Av. Dr. Sílvio Lofego Botelho", "addressLocality": "Boa Vista", "addressRegion": "RR", "postalCode": "69301-085", "addressCountry": "BR"}, "geo": {"@type": "GeoCoordinates", "latitude": 2.81663, "longitude": -60.6705}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "12:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "14:00", "closes": "17:00"}], "sameAs": ["https://www.facebook.com/961437977260521"]}</script>
 <style>
 :root{
   --tinta:#0E2A33;      /* texto e fundos escuros */
@@ -169,10 +173,49 @@ footer{background:var(--tinta);color:#B5C8CC;padding:44px 0 96px;font-size:.92re
 footer p+p{margin-top:8px}
 footer .ex{color:var(--tinta)}
 footer b{color:#fff}
+footer a{color:#fff}
 
-.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:50;box-shadow:0 10px 24px -8px rgba(0,0,0,.45);border:1.5px solid rgba(255,255,255,.6);background:var(--petroleo);color:#fff}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:50;box-shadow:0 10px 24px -8px rgba(0,0,0,.45);border:1.5px solid rgba(255,255,255,.6)}
+
+/* abertura em duas colunas */
+.hero-grid{display:-webkit-flex;display:flex;flex-wrap:wrap;align-items:center}
+.hero-txt{width:100%}
+.hero-card{width:100%;margin-top:30px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:var(--r-l);padding:22px}
+.hero-card .st{display:-webkit-flex;display:flex;align-items:center;font-weight:700;font-size:1.05rem}
+.hero-card .st i{width:11px;height:11px;border-radius:50%;background:#9AA9AD;margin-right:10px;flex:none}
+.hero-card .st.ab i{background:#3DDC84;box-shadow:0 0 0 4px rgba(61,220,132,.22)}
+.hero-card dl{margin:16px 0 0}
+.hero-card dt{font-size:.8rem;color:#8FD6DC;letter-spacing:.06em;text-transform:uppercase;margin-top:12px}
+.hero-card dd{margin:2px 0 0;color:#E3EEF0}
+.hero-card dd a{color:#fff;font-weight:700;text-decoration:none}
+.nota{display:-webkit-flex;display:flex;align-items:center;margin-top:26px;color:#C4D6DA;font-size:.92rem}
+.nota b{font-size:1.9rem;color:#fff;margin-right:12px;line-height:1}
+/* empresas */
+.emp{display:-webkit-flex;display:flex;flex-wrap:wrap;margin:0 -10px}
+.emp>div{width:100%;padding:0 10px}
+.check{list-style:none;margin:18px 0 0;padding:0}
+.check li{position:relative;padding:0 0 12px 34px}
+.check li:before{content:"";position:absolute;left:0;top:3px;width:22px;height:22px;border-radius:50%;background:var(--petroleo) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat}
+.orc{background:var(--tinta);color:#fff;border-radius:var(--r-l);padding:28px;margin-top:24px;box-shadow:var(--sh-2)}
+.orc h3{font-size:1.4rem}
+.orc p{color:#C4D6DA;margin-top:10px}
+.orc .btn{margin-top:20px}
+.btn-zap{background:#1FAF55;color:#fff}
+.btn-zap:hover{background:#178F45}
+/* dúvidas */
+.faq details{background:#fff;border:1px solid var(--linha);border-radius:var(--r-m);margin-bottom:10px;box-shadow:var(--sh-1)}
+.faq summary{cursor:pointer;font-weight:700;padding:18px 20px;list-style:none;position:relative;padding-right:52px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";position:absolute;right:20px;top:12px;font-size:1.6rem;color:var(--petroleo);font-weight:400}
+.faq details[open] summary:after{content:"–"}
+.faq details p{padding:0 20px 18px;color:var(--cinza)}
+.zap-flut{position:fixed;right:18px;bottom:18px;z-index:50;width:58px;height:58px;border-radius:50%;background:#1FAF55;display:none;align-items:center;justify-content:center;box-shadow:0 10px 24px -8px rgba(0,0,0,.45)}
+.zap-flut svg{width:30px;height:30px}
 
 @media (min-width:760px){
+  .zap-flut{display:-webkit-flex;display:flex}
+  .emp>div{width:50%}
+  .orc{margin-top:0}
   .wrap{padding:0 28px}
   section{padding:84px 0}
   .burger{display:none}
@@ -183,6 +226,7 @@ footer b{color:#fff}
   nav.menu a.btn:hover{text-decoration:none}
   .hero .wrap{padding-top:80px;padding-bottom:84px}
   .card{width:50%}
+  .card.t4{width:50%}
   .painel{padding:30px 32px 32px}
   .tipos{padding:18px 24px 8px}
   .rodape-ficha{padding:14px 32px}
@@ -191,7 +235,10 @@ footer b{color:#fff}
   .fixo{display:none}
 }
 @media (min-width:1020px){
+  .hero-txt{width:58%}
+  .hero-card{width:38%;margin:0 0 0 4%}
   .card.t3{width:33.333%}
+  .card.t4{width:25%}
 }
 </style>
 </head>
@@ -210,23 +257,34 @@ footer b{color:#fff}
     <nav class="menu" id="menu" aria-label="Principal">
       <a href="#exames">Tipos de exame</a>
       <a href="#servicos">Serviços</a>
-      <a href="#atendimento">Atendimento</a>
+      <a href="#empresas">Para empresas</a>
+      <a href="#duvidas">Dúvidas</a>
       <a href="#contato">Contato</a>
-      <a class="btn btn-p" href="tel:+5595991610303">Ligar</a>
+      <a class="btn btn-p" href="https://wa.me/5595991610303?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20exame." target="_blank" rel="noopener">Agendar</a>
     </nav>
   </div>
 </header>
 
 <main>
   <div class="hero dark" id="inicio">
-    <div class="wrap">
-      <span class="olho">Centro · Boa Vista, Roraima</span>
-      <h1>Medicina e segurança do trabalho</h1>
-      <p class="lead">Clínica de medicina e segurança do trabalho em Boa Vista. Veja abaixo quando cada tipo de exame ocupacional é feito.</p>
-      <div class="acoes">
-        <a class="btn btn-p" href="#exames">Ver tipos de exame</a>
-        <a class="btn btn-linha" href="tel:+5595991610303">Ligar (95) 99161-0303</a>
+    <div class="wrap hero-grid">
+      <div class="hero-txt">
+        <span class="olho">Centro · Boa Vista, Roraima</span>
+        <h1>Medicina e segurança do trabalho</h1>
+        <p class="lead">Exames ocupacionais, PCMSO e adequação às normas regulamentadoras para empresas de Boa Vista. Agende o exame do seu funcionário pelo WhatsApp.</p>
+        <div class="acoes">
+          <a class="btn btn-p" href="https://wa.me/5595991610303?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20exame." target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+          <a class="btn btn-linha" href="#exames">Ver tipos de exame</a>
+        </div>
       </div>
+      <aside class="hero-card" aria-label="Atendimento">
+        <div class="st" id="status"><i></i><span>Segunda a sexta</span></div>
+        <dl>
+          <dt>Horário</dt><dd>8h às 12h e 14h às 17h</dd>
+          <dt>Endereço</dt><dd>Av. Dr. Sílvio Lofego Botelho, <span class="ex">nº 000</span><br>Centro, Boa Vista</dd>
+          <dt>Telefones</dt><dd><a href="tel:+559532246659">(95) 3224-6659</a> · <a href="tel:+5595991610303">(95) 99161-0303</a></dd>
+        </dl>
+      </aside>
     </div>
   </div>
   <div class="faixa-seg" aria-hidden="true"></div>
@@ -286,14 +344,38 @@ footer b{color:#fff}
         <h2>O que a clínica faz</h2>
       </div>
       <div class="cards">
-        <div class="card t3"><div class="in"><div class="pt"></div><h3>Exames ocupacionais</h3><p class="ex">Exames clínicos e complementares e emissão do atestado de saúde ocupacional (ASO).</p></div></div>
-        <div class="card t3"><div class="in"><div class="pt"></div><h3>PCMSO</h3><p class="ex">Elaboração e acompanhamento do programa de controle médico de saúde ocupacional da empresa.</p></div></div>
-        <div class="card t3"><div class="in"><div class="pt"></div><h3>Segurança do trabalho</h3><p class="ex">Apoio à empresa no gerenciamento de riscos e no cumprimento das normas regulamentadoras.</p></div></div>
+        <div class="card t4"><div class="in"><div class="pt"></div><h3>Exames ocupacionais</h3><p>Admissional, periódico, mudança de função, retorno ao trabalho e demissional, com emissão do ASO.</p></div></div>
+        <div class="card t4"><div class="in"><div class="pt"></div><h3>PCMSO</h3><p>Programa de Controle Médico de Saúde Ocupacional da empresa, conforme a NR-7.</p></div></div>
+        <div class="card t4"><div class="in"><div class="pt"></div><h3>Segurança do trabalho</h3><p>Apoio à empresa na adequação às normas regulamentadoras (NRs) e no gerenciamento de riscos.</p></div></div>
+        <div class="card t4"><div class="in"><div class="pt"></div><h3>Raio X e fisioterapia</h3><p>Raio X para funcionários de empresas e fisioterapia pélvica, <span class="ex">com agendamento pela clínica</span>.</p></div></div>
       </div>
     </div>
   </section>
 
-  <section id="atendimento">
+  <section id="empresas">
+    <div class="wrap"><div class="emp">
+      <div>
+        <span class="olho">Para empresas</span>
+        <h2>Saúde ocupacional da sua equipe em um só lugar</h2>
+        <p class="lead" style="margin-top:12px">Do exame admissional ao demissional, a clínica cuida da parte médica e documental para a empresa ficar em dia com as normas.</p>
+        <ul class="check">
+          <li>Exames ocupacionais com emissão do ASO</li>
+          <li>PCMSO elaborado e acompanhado pelo médico coordenador</li>
+          <li>Adequação às normas regulamentadoras (NRs)</li>
+          <li class="ex">Atendimento a empresas de todos os portes, com contrato mensal ou por exame</li>
+        </ul>
+      </div>
+      <div>
+        <div class="orc dark">
+          <h3>Peça um orçamento para a sua empresa</h3>
+          <p>Diga quantos funcionários a empresa tem e quais exames precisa. A clínica responde pelo WhatsApp.</p>
+          <a class="btn btn-zap" href="https://wa.me/5595991610303?text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20de%20medicina%20do%20trabalho%20para%20a%20minha%20empresa." target="_blank" rel="noopener">Pedir orçamento pelo WhatsApp</a>
+        </div>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="areia" id="atendimento">
     <div class="wrap">
       <div class="cab">
         <span class="olho">Atendimento</span>
@@ -308,6 +390,21 @@ footer b{color:#fff}
     </div>
   </section>
 
+  <section id="duvidas">
+    <div class="wrap">
+      <div class="cab">
+        <span class="olho">Dúvidas</span>
+        <h2>Perguntas frequentes</h2>
+      </div>
+      <div class="faq">
+        <details><summary>Preciso agendar ou posso ir direto?</summary><p class="ex">Recomendamos agendar pelo WhatsApp ou pelo telefone, para garantir o horário e saber quais documentos levar.</p></details>
+        <details><summary>O que levar no dia do exame?</summary><p class="ex">Documento com foto, a guia de encaminhamento da empresa e, se houver, exames complementares já feitos.</p></details>
+        <details><summary>Em quanto tempo sai o ASO?</summary><p class="ex">Na maioria dos casos, no mesmo dia. Quando há exames complementares, o prazo é informado no agendamento.</p></details>
+        <details><summary>A clínica atende trabalhador sem empresa?</summary><p class="ex">Sim. Entre em contato para saber como funciona o atendimento particular.</p></details>
+      </div>
+    </div>
+  </section>
+
   <section class="contato dark" id="contato">
     <div class="wrap">
       <span class="olho">Contato</span>
@@ -315,19 +412,21 @@ footer b{color:#fff}
       <div class="cols">
         <dl class="col">
           <dt>Endereço</dt>
-          <dd><span class="ex">Rua e número a confirmar</span><br>Centro, Boa Vista, Roraima</dd>
+          <dd>Av. Dr. Sílvio Lofego Botelho, <span class="ex">nº 000</span><br>Centro, Boa Vista, RR, 69301-085</dd>
           <dt>Horário</dt>
-          <dd class="ex">Segunda a sexta, das 7h30 às 17h30 (exemplo)</dd>
+          <dd>Segunda a sexta, das 8h às 12h e das 14h às 17h</dd>
         </dl>
         <dl class="col">
-          <dt>Telefone</dt>
-          <dd><a href="tel:+5595991610303">(95) 99161-0303</a></dd>
+          <dt>Telefones</dt>
+          <dd><a href="tel:+559532246659">(95) 3224-6659</a></dd>
+          <dd><a href="tel:+5595991610303">(95) 99161-0303</a> <small>(WhatsApp)</small></dd>
           <dt>E-mail</dt>
           <dd class="ex">contato@exemplo.com.br</dd>
         </dl>
         <div class="col">
-          <a class="btn btn-p" href="tel:+5595991610303">Ligar para a clínica</a>
-          <a class="btn btn-linha" style="margin-top:12px;color:#fff" href="https://www.google.com/maps/search/?api=1&amp;query=Cl%C3%ADnica+Medtrab+Centro+Boa+Vista+RR" target="_blank" rel="noopener">Ver no mapa</a>
+          <a class="btn btn-zap" href="https://wa.me/5595991610303" target="_blank" rel="noopener">Chamar no WhatsApp</a><br>
+          <a class="btn btn-p" style="margin-top:12px" href="tel:+559532246659">Ligar para a clínica</a><br>
+          <a class="btn btn-linha" style="margin-top:12px;color:#fff" href="https://www.google.com/maps/search/?api=1&amp;query=2.81663%2C-60.6705" target="_blank" rel="noopener">Ver no mapa</a>
         </div>
       </div>
     </div>
@@ -339,11 +438,13 @@ footer b{color:#fff}
     <p><b>Clínica Medtrab</b> · Medicina e segurança do trabalho · Boa Vista, Roraima</p>
     <p>Responsável técnico: <span class="ex">Dr(a). Nome Sobrenome, CRM-RR nº 000</span></p>
     <p>Este site tem caráter exclusivamente informativo, conforme a Resolução CFM nº 2.336/2023. Não substitui consulta médica.</p>
-    <p>Protótipo de site, sem vínculo oficial com a clínica.</p>
+    <p><a href="https://www.facebook.com/961437977260521" target="_blank" rel="noopener">Facebook</a></p>
+    <p>Protótipo de site, sem vínculo oficial com a clínica · José Augusto Moura.</p>
   </div>
 </footer>
 
-<a class="btn fixo" href="tel:+5595991610303">Ligar para a clínica</a>
+<a class="btn fixo btn-zap" href="https://wa.me/5595991610303?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20exame." target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+<a class="zap-flut" href="https://wa.me/5595991610303" target="_blank" rel="noopener" aria-label="Chamar no WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1.1 2.7.1.2 1.9 2.9 4.6 4 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.3z"/></svg></a>
 
 <script>
 (function(){
@@ -358,6 +459,14 @@ footer b{color:#fff}
     m.addEventListener('click',function(e){
       if(e.target.tagName==='A'){m.className='menu';b.setAttribute('aria-expanded','false');}
     });
+  }
+  /* aberto agora? horário de Boa Vista (UTC-4) */
+  var st=document.getElementById('status');
+  if(st){
+    var d=new Date(Date.now()-4*3600*1000),dia=d.getUTCDay(),min=d.getUTCHours()*60+d.getUTCMinutes();
+    var ab=dia>=1&&dia<=5&&((min>=480&&min<720)||(min>=840&&min<1020));
+    st.className=ab?'st ab':'st';
+    st.getElementsByTagName('span')[0].innerHTML=ab?'Aberto agora':'Fechado agora · abre seg a sex, 8h';
   }
   /* ficha de exames: um painel por vez */
   var botoes=document.querySelectorAll('.tipos button'),paineis=document.querySelectorAll('.painel');
