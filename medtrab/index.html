@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<!--
+  PROTÓTIPO EM UM ÚNICO ARQUIVO: Clínica Medtrab, medicina e segurança do trabalho, Boa Vista/RR.
+  Abra com dois cliques no navegador. Não precisa de internet. Usa só fontes do aparelho.
+  Funciona em celulares e navegadores de 2017 em diante.
+
+  DADOS REAIS (informados pelo cliente a partir de uma busca no Google Maps de 15/12; não foram
+  encontrados em outra fonte pública, então confirme com a clínica):
+   - Nome: Clínica Medtrab · Bairro: Centro, Boa Vista/RR · Telefone: (95) 99161-0303
+
+  TEXTOS DE EXEMPLO (marcados no site com fundo amarelo e sublinhado pontilhado, class="ex"):
+   1. Rua e número, horário de atendimento e e-mail.
+   2. Lista de serviços, passos do atendimento e perguntas frequentes.
+   3. Nome do médico responsável técnico e número do CRM (rodapé).
+   4. Logotipo: hoje é um ícone provisório (cruz), trocar pelo logotipo real.
+  Ao trocar um texto, apague também class="ex" daquele trecho.
+
+  FICHA DE EXAMES: os prazos seguem a NR-7 (PCMSO), conferidos em resumos das versões de 2020 e 2022.
+  Quem define o que vale para cada empresa é o médico coordenador do PCMSO. Peça para ele revisar
+  essa seção antes de publicar.
+
+  PUBLICIDADE MÉDICA (Resolução CFM nº 2.336/2023): este protótipo NÃO usa preços, notas, avaliações,
+  depoimentos, fotos de antes e depois nem promessa de resultado. Mesmo que a resolução permita
+  alguns desses itens com limites, foi escolhido o caminho mais sóbrio. Revise com o responsável técnico.
+
+  ANTES DE PUBLICAR:
+   - Apague a faixa "Protótipo" no topo e a frase "Protótipo de site" no rodapé.
+   - Apague a linha <meta name="robots" ...> (ela esconde o site do Google).
+   - Troque https://exemplo.com.br pelo endereço real, no topo e no bloco de dados do Google.
+-->
+<html lang="pt-BR" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.className='js';</script>
+<title>Clínica Medtrab · Medicina e segurança do trabalho em Boa Vista, RR (protótipo)</title>
+<meta name="description" content="Clínica de medicina e segurança do trabalho no Centro de Boa Vista, Roraima. Protótipo de site.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="Clínica Medtrab · Medicina e segurança do trabalho · Boa Vista, RR">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0E2A33">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230F6B73'/%3E%3Cpath d='M13 7h6v6h6v6h-6v6h-6v-6H7v-6h6z' fill='%23fff'/%3E%3C/svg%3E">
+<!-- No site real: dados da clínica para o Google (MedicalBusiness), com endereço completo, horário e CNPJ. -->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MedicalBusiness", "name": "Clínica Medtrab", "url": "https://exemplo.com.br", "telephone": "+55 95 99161-0303", "medicalSpecialty": "Occupational", "address": {"@type": "PostalAddress", "addressLocality": "Boa Vista", "addressRegion": "RR", "addressCountry": "BR", "streetAddress": "Centro"}}</script>
+<style>
+:root{
+  --tinta:#0E2A33;      /* texto e fundos escuros */
+  --petroleo:#0F6B73;   /* cor principal */
+  --petroleo-dk:#0B525A;
+  --papel:#F4F8F8;
+  --areia:#E2EEEE;
+  --linha:rgba(14,42,51,.14);
+  --linha-f:rgba(14,42,51,.26);
+  --cinza:#506268;
+  --ambar:#F2A900;      /* segurança: usada em pontos pequenos */
+  --marca-ex:#FFF0B3;
+  --marca-ex-linha:#8A6D00;
+  --r-m:12px; --r-l:20px;
+  --max:1160px;
+  --sh-1:0 1px 2px -1px rgba(14,42,51,.12),0 2px 6px -2px rgba(14,42,51,.10);
+  --sh-2:0 4px 8px -3px rgba(14,42,51,.12),0 12px 24px -10px rgba(14,42,51,.22);
+  --f:"Segoe UI",-apple-system,system-ui,Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--f);font-size:17px;line-height:1.6;color:var(--tinta);background:var(--papel)}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus{outline:3px solid var(--petroleo);outline-offset:2px}
+:focus:not(:focus-visible){outline:0}
+:focus-visible{outline:3px solid var(--petroleo);outline-offset:2px}
+.dark :focus-visible{outline-color:#fff}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+h1,h2,h3{font-weight:700;line-height:1.15;letter-spacing:-.01em;margin:0}
+h1{font-size:34px;font-size:clamp(2rem,5vw,3.4rem);font-weight:800}
+h2{font-size:28px;font-size:clamp(1.6rem,3vw,2.3rem)}
+h3{font-size:1.15rem;line-height:1.3}
+p{margin:0}
+.lead{font-size:1.1rem;color:var(--cinza);max-width:58ch}
+
+.ex{background:var(--marca-ex);color:var(--tinta);text-decoration:underline dotted var(--marca-ex-linha);text-underline-offset:4px;-webkit-text-decoration:underline dotted var(--marca-ex-linha)}
+.olho{display:block;font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--petroleo);margin-bottom:12px}
+.dark .olho{color:#8FD6DC}
+
+.aviso{background:#F2C94C;color:#111;font-size:.82rem;text-align:center;padding:7px 14px}
+.aviso .ex{background:#fff}
+
+/* topo */
+header.topo{position:-webkit-sticky;position:sticky;top:0;z-index:40;background:rgba(244,248,248,.97);border-bottom:1px solid var(--linha)}
+.topo .wrap{display:-webkit-flex;display:flex;align-items:center;min-height:66px}
+.marca{display:-webkit-flex;display:flex;align-items:center;text-decoration:none;font-weight:800;font-size:1.15rem;line-height:1.1}
+.marca svg{width:36px;height:36px;margin-right:10px;flex:none}
+.marca small{display:block;font-weight:500;font-size:.68rem;letter-spacing:.06em;color:var(--cinza);margin-top:2px}
+.burger{margin-left:auto;background:none;border:1.5px solid var(--tinta);border-radius:999px;padding:8px 16px;font-weight:600;cursor:pointer}
+nav.menu{display:none;position:absolute;left:0;right:0;top:100%;background:var(--papel);border-bottom:1px solid var(--linha);padding:6px 20px 18px;box-shadow:var(--sh-2)}
+nav.menu.aberto{display:block}
+nav.menu a{display:block;text-decoration:none;font-weight:500;padding:12px 0;border-bottom:1px solid var(--linha)}
+nav.menu a.btn{display:-webkit-flex;display:flex;margin-top:16px;border-bottom:0;color:#fff}
+
+.btn{display:-webkit-inline-flex;display:inline-flex;align-items:center;justify-content:center;min-height:48px;border:0;cursor:pointer;text-decoration:none;font-weight:700;padding:12px 24px;border-radius:999px;font-size:1rem;line-height:1.2;text-align:center}
+.btn-p{background:var(--petroleo);color:#fff}
+.btn-p:hover{background:var(--petroleo-dk)}
+.btn-linha{background:transparent;border:1.5px solid currentColor}
+.dark .btn-p{background:#fff;color:var(--tinta)}
+.dark .btn-p:hover{background:var(--areia)}
+
+/* abertura */
+.hero{background:var(--tinta);color:#fff;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-90px;bottom:-110px;width:360px;height:360px;border-radius:50%;border:44px solid rgba(143,214,220,.12)}
+.hero .wrap{position:relative;z-index:1;padding-top:48px;padding-bottom:52px}
+.hero h1{max-width:16ch}
+.hero .lead{color:#C4D6DA;margin-top:18px}
+.hero .acoes{display:-webkit-flex;display:flex;flex-wrap:wrap;margin:28px -6px 0}
+.hero .acoes .btn{margin:0 6px 12px}
+.hero .btn-linha{color:#fff}
+.faixa-seg{height:8px;background:repeating-linear-gradient(135deg,var(--ambar) 0,var(--ambar) 14px,var(--tinta) 14px,var(--tinta) 28px)}
+
+section{padding:60px 0}
+.areia{background:var(--areia)}
+.cab{margin-bottom:28px}
+.cab .lead{margin-top:12px}
+
+/* FICHA DE EXAMES (destaque) */
+.ficha{background:#fff;border:1px solid var(--linha);border-radius:var(--r-l);box-shadow:var(--sh-2);overflow:hidden}
+.tipos{display:-webkit-flex;display:flex;flex-wrap:wrap;padding:14px 14px 4px;background:var(--areia);border-bottom:1px solid var(--linha)}
+.js .tipos button{margin:0 8px 10px 0}
+.tipos button{border:1.5px solid var(--linha-f);background:#fff;border-radius:999px;padding:10px 16px;min-height:44px;font-weight:600;cursor:pointer;font-size:.95rem}
+.tipos button[aria-pressed=true]{background:var(--tinta);border-color:var(--tinta);color:#fff}
+.no-js .tipos{display:none}
+.painel{padding:24px 20px 26px}
+.js .painel{display:none}
+.js .painel.on{display:block}
+.no-js .painel{border-top:1px solid var(--linha)}
+.painel h3{font-size:1.4rem}
+.quando{margin-top:14px;padding:16px 18px;border-left:5px solid var(--ambar);background:var(--papel);border-radius:0 var(--r-m) var(--r-m) 0}
+.quando b{display:block;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--cinza);margin-bottom:4px}
+.quando span{font-size:1.12rem;font-weight:600}
+.painel p.mais{margin-top:14px;color:var(--cinza);max-width:62ch}
+.rodape-ficha{padding:14px 20px;font-size:.86rem;color:var(--cinza);border-top:1px solid var(--linha);background:var(--papel)}
+
+/* serviços e passos */
+.cards{display:-webkit-flex;display:flex;flex-wrap:wrap;margin:0 -8px}
+.card{width:100%;padding:0 8px 16px}
+.card .in{height:100%;background:#fff;border:1px solid var(--linha);border-radius:var(--r-l);padding:22px;box-shadow:var(--sh-1)}
+.card h3{margin-bottom:8px}
+.card p{color:var(--cinza);font-size:.96rem}
+.card .pt{width:34px;height:5px;background:var(--ambar);border-radius:3px;margin-bottom:14px}
+.passos{list-style:none;margin:0;padding:0;counter-reset:p}
+.passos li{counter-increment:p;position:relative;padding:0 0 26px 60px}
+.passos li:before{content:counter(p);position:absolute;left:0;top:0;width:44px;height:44px;border-radius:50%;background:var(--petroleo);color:#fff;font-weight:800;font-size:1.2rem;display:-webkit-flex;display:flex;align-items:center;justify-content:center}
+.passos li:after{content:"";position:absolute;left:21px;top:48px;bottom:4px;width:2px;background:var(--linha-f)}
+.passos li:last-child:after{display:none}
+.passos p{color:var(--cinza);font-size:.96rem;margin-top:4px}
+
+/* contato */
+.contato{background:var(--petroleo);color:#fff}
+.contato .cols{display:-webkit-flex;display:flex;flex-wrap:wrap;margin:24px -12px 0}
+.contato .col{width:100%;padding:0 12px 20px}
+.contato dt{font-size:.85rem;opacity:.8;margin-top:14px}
+.contato dt:first-child{margin-top:0}
+.contato dd{margin:2px 0 0;font-size:1.12rem}
+.contato dd a{text-decoration:none;font-weight:700;font-size:1.4rem}
+.contato .btn{margin:6px 0 0}
+.contato .btn-p{background:#fff;color:var(--tinta)}
+
+footer{background:var(--tinta);color:#B5C8CC;padding:44px 0 96px;font-size:.92rem}
+footer p+p{margin-top:8px}
+footer .ex{color:var(--tinta)}
+footer b{color:#fff}
+
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:50;box-shadow:0 10px 24px -8px rgba(0,0,0,.45);border:1.5px solid rgba(255,255,255,.6);background:var(--petroleo);color:#fff}
+
+@media (min-width:760px){
+  .wrap{padding:0 28px}
+  section{padding:84px 0}
+  .burger{display:none}
+  nav.menu{display:-webkit-flex;display:flex;position:static;background:none;border:0;box-shadow:none;padding:0;margin-left:auto;align-items:center}
+  nav.menu a{border:0;padding:8px 12px;font-size:.95rem}
+  nav.menu a:hover{text-decoration:underline;text-underline-offset:5px}
+  nav.menu a.btn{margin:0 0 0 8px;padding:10px 20px;min-height:44px}
+  nav.menu a.btn:hover{text-decoration:none}
+  .hero .wrap{padding-top:80px;padding-bottom:84px}
+  .card{width:50%}
+  .painel{padding:30px 32px 32px}
+  .tipos{padding:18px 24px 8px}
+  .rodape-ficha{padding:14px 32px}
+  .contato .col{width:33.333%}
+  footer{padding-bottom:56px}
+  .fixo{display:none}
+}
+@media (min-width:1020px){
+  .card.t3{width:33.333%}
+}
+</style>
+</head>
+<body>
+
+<div class="aviso" role="note"><b>Protótipo de demonstração.</b> Os trechos com <span class="ex">fundo amarelo e sublinhado pontilhado</span> são textos de exemplo, a trocar pelos da clínica.</div>
+
+<header class="topo">
+  <div class="wrap">
+    <a class="marca" href="#inicio">
+      <!-- Ícone provisório: trocar pelo logotipo real da clínica -->
+      <svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="8" fill="#0F6B73"/><path d="M15 8h6v7h7v6h-7v7h-6v-7H8v-6h7z" fill="#fff"/><circle cx="29" cy="7" r="3" fill="#F2A900"/></svg>
+      <span>Clínica Medtrab<small>Medicina e segurança do trabalho</small></span>
+    </a>
+    <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav class="menu" id="menu" aria-label="Principal">
+      <a href="#exames">Tipos de exame</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#atendimento">Atendimento</a>
+      <a href="#contato">Contato</a>
+      <a class="btn btn-p" href="tel:+5595991610303">Ligar</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero dark" id="inicio">
+    <div class="wrap">
+      <span class="olho">Centro · Boa Vista, Roraima</span>
+      <h1>Medicina e segurança do trabalho</h1>
+      <p class="lead">Clínica de medicina e segurança do trabalho em Boa Vista. Veja abaixo quando cada tipo de exame ocupacional é feito.</p>
+      <div class="acoes">
+        <a class="btn btn-p" href="#exames">Ver tipos de exame</a>
+        <a class="btn btn-linha" href="tel:+5595991610303">Ligar (95) 99161-0303</a>
+      </div>
+    </div>
+  </div>
+  <div class="faixa-seg" aria-hidden="true"></div>
+
+  <section id="exames">
+    <div class="wrap">
+      <div class="cab">
+        <span class="olho">Ficha de exames</span>
+        <h2>Qual exame é este e quando se faz?</h2>
+        <p class="lead">Toque no tipo de exame para ver quando ele acontece. Quem define o que vale para cada empresa é o médico coordenador do programa de saúde ocupacional (PCMSO).</p>
+      </div>
+
+      <div class="ficha">
+        <div class="tipos" role="group" aria-label="Tipo de exame ocupacional">
+          <button type="button" data-alvo="p-adm" aria-pressed="true">Admissional</button>
+          <button type="button" data-alvo="p-per" aria-pressed="false">Periódico</button>
+          <button type="button" data-alvo="p-mud" aria-pressed="false">Mudança de função</button>
+          <button type="button" data-alvo="p-ret" aria-pressed="false">Retorno ao trabalho</button>
+          <button type="button" data-alvo="p-dem" aria-pressed="false">Demissional</button>
+        </div>
+
+        <div class="painel on" id="p-adm">
+          <h3>Exame admissional</h3>
+          <div class="quando"><b>Quando é feito</b><span>Antes de a pessoa começar a trabalhar.</span></div>
+          <p class="mais">Serve para verificar se a saúde da pessoa é compatível com as atividades da função para a qual ela foi contratada.</p>
+        </div>
+        <div class="painel" id="p-per">
+          <h3>Exame periódico</h3>
+          <div class="quando"><b>Quando é feito</b><span>Em intervalos definidos no programa de saúde da empresa (PCMSO), de acordo com os riscos da função.</span></div>
+          <p class="mais">Para quem não tem exposição a riscos ocupacionais identificados, o exame clínico é feito a cada dois anos.</p>
+        </div>
+        <div class="painel" id="p-mud">
+          <h3>Exame de mudança de função</h3>
+          <div class="quando"><b>Quando é feito</b><span>Antes da data da mudança.</span></div>
+          <p class="mais">Vale quando a mudança de função altera os riscos a que a pessoa fica exposta. O acompanhamento de saúde é ajustado aos novos riscos.</p>
+        </div>
+        <div class="painel" id="p-ret">
+          <h3>Exame de retorno ao trabalho</h3>
+          <div class="quando"><b>Quando é feito</b><span>Antes de a pessoa voltar às suas funções.</span></div>
+          <p class="mais">Vale para quem ficou afastada por 30 dias ou mais, por doença ou acidente, relacionados ou não ao trabalho. O médico também avalia se o retorno deve ser gradual.</p>
+        </div>
+        <div class="painel" id="p-dem">
+          <h3>Exame demissional</h3>
+          <div class="quando"><b>Quando é feito</b><span>Em até 10 dias, contados do término do contrato.</span></div>
+          <p class="mais">Pode ser dispensado se o último exame ocupacional foi feito há menos de 135 dias, em empresas de grau de risco 1 e 2, ou há menos de 90 dias, em empresas de grau de risco 3 e 4.</p>
+        </div>
+
+        <p class="rodape-ficha">Prazos conforme a NR-7 (Programa de Controle Médico de Saúde Ocupacional). Informação geral: o que vale para o seu caso é definido pelo médico responsável.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="areia" id="servicos">
+    <div class="wrap">
+      <div class="cab">
+        <span class="olho">Serviços</span>
+        <h2>O que a clínica faz</h2>
+      </div>
+      <div class="cards">
+        <div class="card t3"><div class="in"><div class="pt"></div><h3>Exames ocupacionais</h3><p class="ex">Exames clínicos e complementares e emissão do atestado de saúde ocupacional (ASO).</p></div></div>
+        <div class="card t3"><div class="in"><div class="pt"></div><h3>PCMSO</h3><p class="ex">Elaboração e acompanhamento do programa de controle médico de saúde ocupacional da empresa.</p></div></div>
+        <div class="card t3"><div class="in"><div class="pt"></div><h3>Segurança do trabalho</h3><p class="ex">Apoio à empresa no gerenciamento de riscos e no cumprimento das normas regulamentadoras.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="atendimento">
+    <div class="wrap">
+      <div class="cab">
+        <span class="olho">Atendimento</span>
+        <h2>Como funciona</h2>
+      </div>
+      <ol class="passos">
+        <li><h3>Contato</h3><p class="ex">A empresa ou o trabalhador liga para a clínica e informa o tipo de exame necessário.</p></li>
+        <li><h3>Agendamento</h3><p class="ex">A clínica informa o dia, o horário e os documentos que devem ser levados.</p></li>
+        <li><h3>Exame</h3><p class="ex">O exame é feito na clínica, no Centro de Boa Vista, com o médico responsável.</p></li>
+        <li><h3>Documento</h3><p class="ex">O atestado de saúde ocupacional (ASO) é entregue conforme o prazo combinado.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="contato dark" id="contato">
+    <div class="wrap">
+      <span class="olho">Contato</span>
+      <h2>Onde estamos</h2>
+      <div class="cols">
+        <dl class="col">
+          <dt>Endereço</dt>
+          <dd><span class="ex">Rua e número a confirmar</span><br>Centro, Boa Vista, Roraima</dd>
+          <dt>Horário</dt>
+          <dd class="ex">Segunda a sexta, das 7h30 às 17h30 (exemplo)</dd>
+        </dl>
+        <dl class="col">
+          <dt>Telefone</dt>
+          <dd><a href="tel:+5595991610303">(95) 99161-0303</a></dd>
+          <dt>E-mail</dt>
+          <dd class="ex">contato@exemplo.com.br</dd>
+        </dl>
+        <div class="col">
+          <a class="btn btn-p" href="tel:+5595991610303">Ligar para a clínica</a>
+          <a class="btn btn-linha" style="margin-top:12px;color:#fff" href="https://www.google.com/maps/search/?api=1&amp;query=Cl%C3%ADnica+Medtrab+Centro+Boa+Vista+RR" target="_blank" rel="noopener">Ver no mapa</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="dark">
+  <div class="wrap">
+    <p><b>Clínica Medtrab</b> · Medicina e segurança do trabalho · Boa Vista, Roraima</p>
+    <p>Responsável técnico: <span class="ex">Dr(a). Nome Sobrenome, CRM-RR nº 000</span></p>
+    <p>Este site tem caráter exclusivamente informativo, conforme a Resolução CFM nº 2.336/2023. Não substitui consulta médica.</p>
+    <p>Protótipo de site, sem vínculo oficial com a clínica.</p>
+  </div>
+</footer>
+
+<a class="btn fixo" href="tel:+5595991610303">Ligar para a clínica</a>
+
+<script>
+(function(){
+  /* menu do celular */
+  var b=document.getElementById('burger'),m=document.getElementById('menu');
+  if(b&&m){
+    b.addEventListener('click',function(){
+      var o=m.className.indexOf('aberto')>-1;
+      m.className=o?'menu':'menu aberto';
+      b.setAttribute('aria-expanded',o?'false':'true');
+    });
+    m.addEventListener('click',function(e){
+      if(e.target.tagName==='A'){m.className='menu';b.setAttribute('aria-expanded','false');}
+    });
+  }
+  /* ficha de exames: um painel por vez */
+  var botoes=document.querySelectorAll('.tipos button'),paineis=document.querySelectorAll('.painel');
+  function mostrar(id){
+    var i;
+    for(i=0;i<paineis.length;i++){paineis[i].className=paineis[i].id===id?'painel on':'painel';}
+    for(i=0;i<botoes.length;i++){botoes[i].setAttribute('aria-pressed',botoes[i].getAttribute('data-alvo')===id?'true':'false');}
+  }
+  for(var k=0;k<botoes.length;k++){
+    botoes[k].addEventListener('click',function(){mostrar(this.getAttribute('data-alvo'));});
+  }
+})();
+</script>
+</body>
+</html>

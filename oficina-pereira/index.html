@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<!--
+  PROTÓTIPO EM UM ÚNICO ARQUIVO: Oficina do Pereira Centro Automotivo, Boa Vista/RR.
+  Abra com dois cliques no navegador. Não precisa de internet. Usa só fontes do aparelho.
+  Funciona em celulares e navegadores de 2017 em diante.
+
+  DADOS REAIS (informados pelo cliente a partir de uma busca no Google Maps de 15/12; não foram
+  encontrados em outra fonte pública, então confirme com a oficina):
+   - Nome: Oficina do Pereira Centro Automotivo
+   - Endereço: Rua Barão do Rio Branco, 822, Centro, Boa Vista/RR
+   - Telefone e WhatsApp: (95) 99157-1011 · Instagram: @pereiracentroautomotivorr
+
+  TEXTOS DE EXEMPLO (marcados no site com fundo amarelo e sublinhado pontilhado, class="ex"):
+   1. Horário de funcionamento. ATENÇÃO: a placa "Aberto agora / Fechado agora" usa esse horário de exemplo.
+      Para trocar, edite o bloco HORARIO no final deste arquivo (e a tabela de horários na seção "Onde fica").
+   2. Lista de serviços, passos do atendimento e e-mail.
+  Ao trocar um texto, apague também class="ex" daquele trecho.
+
+  PLACA ABERTO/FECHADO: usa a hora de Boa Vista (UTC-4, sem horário de verão), não a hora do aparelho.
+  Feriados não são considerados.
+
+  ANTES DE PUBLICAR:
+   - Apague a faixa "Protótipo" no topo e a frase "Protótipo de site" no rodapé.
+   - Apague a linha <meta name="robots" ...> (ela esconde o site do Google).
+   - Troque https://exemplo.com.br pelo endereço real, no topo e no bloco de dados do Google.
+   - Não publique preços nem promessas ("o mais barato", "garantia total") sem conferir o Código de Defesa do Consumidor.
+-->
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oficina do Pereira Centro Automotivo · Boa Vista, RR (protótipo)</title>
+<meta name="description" content="Oficina mecânica e centro automotivo no Centro de Boa Vista, Roraima. Rua Barão do Rio Branco, 822. WhatsApp (95) 99157-1011. Protótipo de site.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="Oficina do Pereira Centro Automotivo · Boa Vista, RR">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#15171A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2315171A'/%3E%3Cpath d='M0 26L26 0h6L0 32z' fill='%23FFC400'/%3E%3Ccircle cx='17' cy='17' r='6' fill='none' stroke='%23FFC400' stroke-width='3'/%3E%3C/svg%3E">
+<!-- No site real: dados da oficina para o Google (AutoRepair), com horário e CNPJ. -->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "AutoRepair", "name": "Oficina do Pereira Centro Automotivo", "url": "https://exemplo.com.br", "telephone": "+55 95 99157-1011", "sameAs": ["https://www.instagram.com/pereiracentroautomotivorr"], "address": {"@type": "PostalAddress", "streetAddress": "Rua Barão do Rio Branco, 822", "addressLocality": "Boa Vista", "addressRegion": "RR", "addressCountry": "BR"}}</script>
+<style>
+:root{
+  --asfalto:#15171A;
+  --aco:#23272C;
+  --aco-2:#343A41;
+  --amarelo:#FFC400;
+  --amarelo-dk:#E0A900;
+  --osso:#F2F1EC;
+  --papel:#FAF9F5;
+  --cinza:#5E6368;
+  --linha:rgba(21,23,26,.16);
+  --verde:#2FB45A;
+  --vermelho:#E5483A;
+  --zap:#1FAF5A;
+  --marca-ex:#FFF0B3;
+  --marca-ex-linha:#8A6D00;
+  --max:1160px;
+  --fd:Impact,"Haettenschweiler","Arial Narrow Bold","Roboto Condensed","sans-serif-condensed","Arial Black",sans-serif;
+  --f:"Segoe UI",-apple-system,system-ui,Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:86px;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--f);font-size:17px;line-height:1.6;color:var(--asfalto);background:var(--osso)}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus{outline:3px solid var(--amarelo);outline-offset:2px}
+:focus:not(:focus-visible){outline:0}
+:focus-visible{outline:3px solid var(--amarelo);outline-offset:2px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+h1,h2,h3{margin:0;font-family:var(--fd);font-weight:400;-webkit-text-stroke:.6px currentColor;text-transform:uppercase;letter-spacing:.02em;line-height:1.02}
+h1{font-size:46px;font-size:clamp(2.7rem,9vw,5.2rem)}
+h2{font-size:34px;font-size:clamp(2rem,5vw,3rem)}
+h3{font-size:1.45rem;letter-spacing:.03em}
+p{margin:0}
+.lead{font-size:1.1rem;max-width:56ch}
+
+.ex{background:var(--marca-ex);color:var(--asfalto);text-decoration:underline dotted var(--marca-ex-linha);text-underline-offset:4px;-webkit-text-decoration:underline dotted var(--marca-ex-linha)}
+
+.aviso{background:#F2C94C;color:#111;font-size:.82rem;text-align:center;padding:7px 14px}
+.aviso .ex{background:#fff}
+
+/* topo */
+header.topo{position:-webkit-sticky;position:sticky;top:0;z-index:40;background:var(--asfalto);color:#fff;border-bottom:3px solid var(--amarelo)}
+.topo .wrap{display:-webkit-flex;display:flex;align-items:center;min-height:64px}
+.marca{display:-webkit-flex;display:flex;align-items:center;text-decoration:none;line-height:1}
+.marca svg{width:38px;height:38px;margin-right:10px;flex:none}
+.marca b{display:block;font-family:var(--fd);font-weight:400;font-size:1.3rem;letter-spacing:.04em;text-transform:uppercase}
+.marca small{display:block;font-size:.62rem;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--amarelo);margin-top:4px}
+.burger{margin-left:auto;background:none;border:2px solid #fff;border-radius:6px;padding:8px 16px;font-weight:700;cursor:pointer;color:#fff;text-transform:uppercase;letter-spacing:.05em;font-size:.85rem}
+nav.menu{display:none;position:absolute;left:0;right:0;top:100%;background:var(--aco);padding:4px 20px 18px;border-bottom:3px solid var(--amarelo)}
+nav.menu.aberto{display:block}
+nav.menu a{display:block;text-decoration:none;font-weight:600;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.14)}
+nav.menu a.btn{display:-webkit-flex;display:flex;margin-top:16px;border-bottom:0}
+
+.btn{display:-webkit-inline-flex;display:inline-flex;align-items:center;justify-content:center;min-height:50px;border:0;cursor:pointer;text-decoration:none;font-weight:800;padding:12px 26px;border-radius:6px;font-size:1rem;line-height:1.2;text-align:center;text-transform:uppercase;letter-spacing:.04em}
+.btn:active{-webkit-transform:translateY(1px);transform:translateY(1px)}
+.btn-zap{background:var(--zap);color:#fff}
+.btn-zap:hover{background:#17964B}
+.btn-amarelo{background:var(--amarelo);color:var(--asfalto)}
+.btn-amarelo:hover{background:var(--amarelo-dk)}
+.btn-linha{background:transparent;border:2px solid currentColor}
+.btn svg{width:20px;height:20px;margin-right:10px;flex:none}
+
+/* faixa de segurança */
+.zebra{height:14px;background:repeating-linear-gradient(135deg,var(--amarelo) 0,var(--amarelo) 16px,var(--asfalto) 16px,var(--asfalto) 32px)}
+
+/* abertura */
+.hero{background:var(--aco);color:#fff;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;left:0;right:0;top:0;bottom:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.03) 0,rgba(255,255,255,.03) 1px,transparent 1px,transparent 6px)}
+.hero .wrap{position:relative;padding-top:40px;padding-bottom:44px}
+.hero .lead{color:#D5D8DB;margin-top:18px}
+.hero .acoes{display:-webkit-flex;display:flex;flex-wrap:wrap;margin:26px -6px 0}
+.hero .acoes .btn{margin:0 6px 12px}
+.hero .btn-linha{color:#fff}
+.hero .esq{margin-bottom:30px}
+
+/* placa Aberto/Fechado */
+.placa{position:relative;max-width:420px;background:#E9EAEC;color:var(--asfalto);border:5px solid var(--asfalto);border-radius:14px;box-shadow:0 0 0 3px #B8BCC1,0 18px 30px -12px rgba(0,0,0,.6);padding:20px 22px 18px;text-align:center}
+.placa:before,.placa:after{content:"";position:absolute;top:10px;width:10px;height:10px;border-radius:50%;background:#8C9197;box-shadow:inset 0 -2px 0 rgba(0,0,0,.25)}
+.placa:before{left:12px}
+.placa:after{right:12px}
+.placa .luz{display:inline-block;width:18px;height:18px;border-radius:50%;background:#9AA0A6;margin-right:10px;vertical-align:middle}
+.placa .estado{font-family:var(--fd);font-size:2.3rem;line-height:1;text-transform:uppercase;letter-spacing:.04em}
+.placa .detalhe{margin-top:10px;font-weight:600}
+.placa .nota{margin-top:10px;font-size:.78rem;color:var(--cinza);border-top:1px dashed #A3A8AD;padding-top:8px}
+.placa.aberto .luz{background:var(--verde);box-shadow:0 0 0 4px rgba(47,180,90,.3)}
+.placa.aberto .estado{color:#1C7A3A}
+.placa.fechado .luz{background:var(--vermelho);box-shadow:0 0 0 4px rgba(229,72,58,.3)}
+.placa.fechado .estado{color:#B3291D}
+
+section{padding:56px 0}
+.escuro{background:var(--asfalto);color:#fff}
+.cab{margin-bottom:26px}
+.cab .lead{margin-top:12px;color:var(--cinza)}
+.escuro .cab .lead{color:#C7CBCF}
+.sub{display:inline-block;background:var(--amarelo);color:var(--asfalto);font-weight:800;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;padding:4px 10px;margin-bottom:12px}
+
+/* serviços */
+.cards{display:-webkit-flex;display:flex;flex-wrap:wrap;margin:0 -8px}
+.card{width:100%;padding:0 8px 16px}
+.card .in{height:100%;background:#fff;border:2px solid var(--asfalto);border-radius:8px;padding:22px;box-shadow:6px 6px 0 var(--asfalto)}
+.card .ic{width:50px;height:50px;background:var(--amarelo);border-radius:8px;display:-webkit-flex;display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+.card .ic svg{width:28px;height:28px;fill:none;stroke:var(--asfalto);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.card h3{margin-bottom:8px}
+.card p{color:var(--cinza);font-size:.96rem}
+
+/* passos */
+.passos{list-style:none;margin:0;padding:0;counter-reset:p}
+.passos li{counter-increment:p;position:relative;padding:0 0 26px 64px}
+.passos li:before{content:counter(p);position:absolute;left:0;top:0;width:46px;height:46px;border-radius:8px;background:var(--amarelo);color:var(--asfalto);font-family:var(--fd);font-size:1.6rem;display:-webkit-flex;display:flex;align-items:center;justify-content:center}
+.passos li:after{content:"";position:absolute;left:22px;top:52px;bottom:4px;width:2px;background:rgba(255,255,255,.25)}
+.passos li:last-child:after{display:none}
+.passos p{color:#C7CBCF;font-size:.96rem;margin-top:6px}
+.passos p.ex{color:var(--asfalto)}
+
+/* onde fica */
+.onde{display:-webkit-flex;display:flex;flex-wrap:wrap;margin:0 -12px}
+.onde .col{width:100%;padding:0 12px 22px}
+.onde dt{font-size:.8rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--cinza);margin-top:16px}
+.onde dt:first-child{margin-top:0}
+.onde dd{margin:3px 0 0;font-size:1.12rem}
+.onde dd a{text-decoration:none;font-weight:800;font-size:1.35rem}
+.horas{width:100%;border-collapse:collapse;margin-top:4px}
+.horas td{padding:8px 0;border-bottom:1px solid var(--linha)}
+.horas td:last-child{text-align:right;font-weight:700}
+.horas tr.hoje td{background:#E3E1DA}
+.onde .btn{margin:0 12px 12px 0}
+
+.cta{background:var(--amarelo);color:var(--asfalto);padding:48px 0}
+.cta .wrap{text-align:left}
+.cta p{margin-top:10px;max-width:50ch;font-weight:500}
+.cta .btn{margin-top:22px}
+.cta .btn-zap{box-shadow:5px 5px 0 var(--asfalto)}
+
+footer{background:var(--asfalto);color:#B6BABF;padding:40px 0 96px;font-size:.92rem}
+footer p+p{margin-top:8px}
+footer a{color:#fff}
+footer b{color:#fff}
+footer .ex{color:var(--asfalto)}
+
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:50;box-shadow:0 10px 24px -8px rgba(0,0,0,.55);border:2px solid #fff}
+
+@media (min-width:760px){
+  .wrap{padding:0 28px}
+  section{padding:80px 0}
+  .burger{display:none}
+  nav.menu{display:-webkit-flex;display:flex;position:static;background:none;border:0;padding:0;margin-left:auto;align-items:center}
+  nav.menu a{border:0;padding:8px 12px;font-size:.92rem;text-transform:uppercase;letter-spacing:.05em}
+  nav.menu a:hover{color:var(--amarelo)}
+  nav.menu a.btn{margin:0 0 0 10px;padding:10px 18px;min-height:44px}
+  nav.menu a.btn:hover{color:#fff}
+  .hero .wrap{display:-webkit-flex;display:flex;align-items:center;justify-content:space-between;padding-top:72px;padding-bottom:76px}
+  .hero .esq{width:58%;margin-bottom:0}
+  .hero .dir{width:38%}
+  .card{width:50%}
+  .onde .col{width:33.333%}
+  footer{padding-bottom:52px}
+  .fixo{display:none}
+}
+@media (min-width:1020px){
+  .card{width:33.333%}
+}
+</style>
+</head>
+<body>
+
+<div class="aviso" role="note"><b>Protótipo de demonstração.</b> Os trechos com <span class="ex">fundo amarelo e sublinhado pontilhado</span> são textos de exemplo, a trocar pelos da oficina.</div>
+
+<header class="topo">
+  <div class="wrap">
+    <a class="marca" href="#inicio">
+      <!-- Ícone provisório: trocar pelo logotipo real da oficina -->
+      <svg viewBox="0 0 38 38" aria-hidden="true"><rect width="38" height="38" rx="7" fill="#FFC400"/><circle cx="19" cy="19" r="8" fill="none" stroke="#15171A" stroke-width="4"/><circle cx="19" cy="19" r="2.5" fill="#15171A"/></svg>
+      <span><b>Oficina do Pereira</b><small>Centro Automotivo</small></span>
+    </a>
+    <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav class="menu" id="menu" aria-label="Principal">
+      <a href="#servicos">Serviços</a>
+      <a href="#como">Como funciona</a>
+      <a href="#onde">Onde fica</a>
+      <a class="btn btn-zap" href="https://wa.me/5595991571011" target="_blank" rel="noopener">WhatsApp</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero" id="inicio">
+    <div class="wrap">
+      <div class="esq">
+        <h1>Oficina do Pereira</h1>
+        <p class="lead">Centro automotivo no Centro de Boa Vista. Rua Barão do Rio Branco, 822.</p>
+        <div class="acoes">
+          <a class="btn btn-zap" href="https://wa.me/5595991571011?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20com%20a%20oficina." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.8-.1 1.4z"/></svg>
+            Falar pelo WhatsApp
+          </a>
+          <a class="btn btn-linha" href="#servicos">Ver serviços</a>
+        </div>
+      </div>
+      <div class="dir">
+        <div class="placa" id="placa" role="status" aria-live="polite">
+          <div class="estado"><span class="luz" aria-hidden="true"></span><span id="p-estado">Veja o horário</span></div>
+          <p class="detalhe" id="p-detalhe">Confira os horários na seção "Onde fica".</p>
+          <p class="nota">Hora de Boa Vista. <span class="ex">Horário de exemplo</span>: confirmar com a oficina.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="zebra" aria-hidden="true"></div>
+
+  <section id="servicos">
+    <div class="wrap">
+      <div class="cab">
+        <span class="sub">Serviços</span>
+        <h2>O que a oficina faz</h2>
+        <p class="lead ex">Lista de exemplo. A oficina confirma quais serviços realiza.</p>
+      </div>
+      <div class="cards">
+        <div class="card"><div class="in"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.1L3 17.7 6.3 21l6.3-6.3a4 4 0 0 0 5.1-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg></div><h3>Mecânica geral</h3><p class="ex">Diagnóstico e reparo de motor, câmbio e outros componentes.</p></div></div>
+        <div class="card"><div class="in"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/></svg></div><h3>Freios</h3><p class="ex">Verificação e troca de pastilhas, discos e fluido.</p></div></div>
+        <div class="card"><div class="in"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg></div><h3>Óleo e filtros</h3><p class="ex">Troca de óleo do motor e dos filtros.</p></div></div>
+        <div class="card"><div class="in"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3l10 3-10 3 10 3-10 3 10 3-10 3"/></svg></div><h3>Suspensão e direção</h3><p class="ex">Amortecedores, molas, buchas e alinhamento.</p></div></div>
+        <div class="card"><div class="in"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="16" height="11" rx="2"/><path d="M21 11v3M8 12.5h6M11 9.5v6"/></svg></div><h3>Parte elétrica</h3><p class="ex">Bateria, alternador, motor de partida e iluminação.</p></div></div>
+        <div class="card"><div class="in"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17a8 8 0 1 1 16 0"/><path d="M12 17l4-5"/></svg></div><h3>Revisão</h3><p class="ex">Revisão periódica e checagem dos itens de segurança.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="escuro" id="como">
+    <div class="wrap">
+      <div class="cab">
+        <span class="sub">Como funciona</span>
+        <h2>Do primeiro contato à entrega</h2>
+      </div>
+      <ol class="passos">
+        <li><h3>Fale com a oficina</h3><p class="ex">Chame pelo WhatsApp ou leve o carro até a oficina e conte o que está acontecendo.</p></li>
+        <li><h3>Avaliação</h3><p class="ex">A equipe examina o veículo e explica o que precisa ser feito.</p></li>
+        <li><h3>Orçamento</h3><p class="ex">Você recebe o orçamento e só autoriza o serviço depois de entender o que será feito.</p></li>
+        <li><h3>Entrega</h3><p class="ex">O carro é entregue com a explicação do que foi feito.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="onde">
+    <div class="wrap">
+      <div class="cab">
+        <span class="sub">Onde fica</span>
+        <h2>Centro de Boa Vista</h2>
+      </div>
+      <div class="onde">
+        <dl class="col">
+          <dt>Endereço</dt>
+          <dd>Rua Barão do Rio Branco, 822<br>Centro, Boa Vista, Roraima</dd>
+          <dt>WhatsApp e telefone</dt>
+          <dd><a href="tel:+5595991571011">(95) 99157-1011</a></dd>
+          <dt>Instagram</dt>
+          <dd><a style="font-size:1.12rem;font-weight:700" href="https://www.instagram.com/pereiracentroautomotivorr" target="_blank" rel="noopener">@pereiracentroautomotivorr</a></dd>
+        </dl>
+        <div class="col">
+          <p style="font-size:.8rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--cinza)">Horário <span class="ex" style="letter-spacing:0;text-transform:none;font-weight:600">(exemplo)</span></p>
+          <table class="horas" id="horas">
+            <tbody>
+              <tr data-d="1"><td>Segunda</td><td class="ex">7h30 às 17h30</td></tr>
+              <tr data-d="2"><td>Terça</td><td class="ex">7h30 às 17h30</td></tr>
+              <tr data-d="3"><td>Quarta</td><td class="ex">7h30 às 17h30</td></tr>
+              <tr data-d="4"><td>Quinta</td><td class="ex">7h30 às 17h30</td></tr>
+              <tr data-d="5"><td>Sexta</td><td class="ex">7h30 às 17h30</td></tr>
+              <tr data-d="6"><td>Sábado</td><td class="ex">7h30 às 12h</td></tr>
+              <tr data-d="0"><td>Domingo</td><td class="ex">Fechado</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="col">
+          <a class="btn btn-zap" href="https://wa.me/5595991571011" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="btn btn-amarelo" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Bar%C3%A3o+do+Rio+Branco%2C+822%2C+Centro%2C+Boa+Vista+-+RR" target="_blank" rel="noopener">Ver no mapa</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="cta">
+    <div class="wrap">
+      <h2>Fale com a oficina</h2>
+      <p>Conte o que está acontecendo com o veículo. A resposta chega em horário de atendimento.</p>
+      <a class="btn btn-zap" href="https://wa.me/5595991571011?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20com%20a%20oficina." target="_blank" rel="noopener">Falar pelo WhatsApp</a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><b>Oficina do Pereira Centro Automotivo</b> · Rua Barão do Rio Branco, 822, Centro, Boa Vista/RR</p>
+    <p>WhatsApp (95) 99157-1011 · Instagram <a href="https://www.instagram.com/pereiracentroautomotivorr" target="_blank" rel="noopener">@pereiracentroautomotivorr</a> · <span class="ex">contato@exemplo.com.br</span></p>
+    <p>Protótipo de site, sem vínculo oficial com a oficina.</p>
+  </div>
+</footer>
+
+<a class="btn btn-zap fixo" href="https://wa.me/5595991571011" target="_blank" rel="noopener">Falar pelo WhatsApp</a>
+
+<script>
+(function(){
+  /* ---- HORÁRIO (exemplo): edite aqui. Minutos desde 0h. 0 = domingo ... 6 = sábado. null = fechado. ---- */
+  var HORARIO={
+    0:null,
+    1:[450,1050], 2:[450,1050], 3:[450,1050], 4:[450,1050], 5:[450,1050],  /* 7h30 às 17h30 */
+    6:[450,720]                                                            /* 7h30 às 12h */
+  };
+  var DIAS=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
+
+  function hm(min){var h=Math.floor(min/60),m=min%60;return h+'h'+(m?(m<10?'0':'')+m:'');}
+
+  /* Hora de Boa Vista (UTC-4, sem horário de verão), independente da hora do aparelho */
+  function agoraBV(){
+    var d=new Date(new Date().getTime()-4*3600000);
+    return {dia:d.getUTCDay(),min:d.getUTCHours()*60+d.getUTCMinutes()};
+  }
+
+  function atualizar(){
+    var t=agoraBV(),h=HORARIO[t.dia],aberto=!!(h&&t.min>=h[0]&&t.min<h[1]),detalhe='',i,p,j;
+    if(aberto){
+      detalhe='Fecha hoje às '+hm(h[1])+'.';
+    }else{
+      if(h&&t.min<h[0]){detalhe='Abre hoje às '+hm(h[0])+'.';}
+      else{
+        for(i=1;i<=7;i++){
+          j=(t.dia+i)%7;p=HORARIO[j];
+          if(p){detalhe='Abre '+(i===1?'amanhã':DIAS[j])+' às '+hm(p[0])+'.';break;}
+        }
+      }
+    }
+    var placa=document.getElementById('placa');
+    placa.className='placa '+(aberto?'aberto':'fechado');
+    document.getElementById('p-estado').firstChild.nodeValue=aberto?'Aberto agora':'Fechado agora';
+    document.getElementById('p-detalhe').firstChild.nodeValue=detalhe;
+    var linhas=document.querySelectorAll('#horas tr');
+    for(i=0;i<linhas.length;i++){
+      linhas[i].className=(Number(linhas[i].getAttribute('data-d'))===t.dia)?'hoje':'';
+    }
+  }
+  atualizar();
+  setInterval(atualizar,60000);
+
+  /* ---- menu do celular ---- */
+  var b=document.getElementById('burger'),m=document.getElementById('menu');
+  if(b&&m){
+    b.addEventListener('click',function(){
+      var o=m.className.indexOf('aberto')>-1;
+      m.className=o?'menu':'menu aberto';
+      b.setAttribute('aria-expanded',o?'false':'true');
+    });
+    m.addEventListener('click',function(e){
+      if(e.target.tagName==='A'){m.className='menu';b.setAttribute('aria-expanded','false');}
+    });
+  }
+})();
+</script>
+</body>
+</html>
