@@ -11,7 +11,7 @@
    - Consumo de cada aparelho: tabela da Eletrobras. Sol em Boa Vista: 129 kWh por mês para cada 1 kWp (Solar Task). Com painel de 620 W, dá 80 kWh por painel ao mês.
 
   IDENTIDADE: real. Logo recortado de uma arte do Instagram da empresa, sem redesenho; falta o arquivo original.
-  MAQUETE: feita em Blender (ferramentas-kit/maquetes/casa.py); são imagens, sem 3D no aparelho.
+  MAQUETE: feita em Blender (ferramentas-kit/dl3d/casa.py); são imagens, sem 3D no aparelho.
 
   TROCAR ANTES DE PUBLICAR (class="ex", fundo amarelo): potência do painel, tamanho da bateria, peso por metro, garantia e pagamento.
   Também: faixa "Protótipo", rodapé, <meta name="robots"> e https://exemplo.com.br.
@@ -157,7 +157,7 @@ h3{font-size:1.36rem;font-weight:600;letter-spacing:-.01em;line-height:1.2}
 @keyframes corre{to{stroke-dashoffset:-40}}
 .tag{position:absolute;z-index:3;transform:translate(-50%,-100%);background:#fff;color:var(--noite);border-radius:8px;padding:6px 12px 7px;font-weight:600;line-height:1.15;white-space:nowrap;box-shadow:0 14px 26px -12px rgba(0,0,0,.65);transition:left .4s,top .4s,opacity .25s;pointer-events:none;font-size:1rem}
 .tag small{display:block;font-weight:400;color:var(--texto-2);font-size:.88rem}
-.tag::after{content:"";position:absolute;left:50%;top:100%;width:2px;height:22px;background:#fff;margin-left:-1px}
+.tag::after{content:"";position:absolute;left:calc(50% + var(--d,0px));top:100%;width:2px;height:22px;background:#fff;margin-left:-1px}
 .alvo{position:absolute;width:13%;aspect-ratio:1;transform:translate(-50%,-50%);border:0;background:none;border-radius:50%;cursor:pointer;padding:0;z-index:2}
 .tv{position:absolute;inset:0;background:#7DB8FF;opacity:0;mix-blend-mode:screen;clip-path:polygon(42.107% 36.643%,47.944% 41.333%,47.944% 45.787%,42.107% 41.096%);pointer-events:none}
 .casa.n2 .tv{animation:tv 3.1s steps(1) infinite}@keyframes tv{0%{opacity:.12}18%{opacity:.3}31%{opacity:.05}52%{opacity:.24}70%{opacity:.1}86%{opacity:.34}}
@@ -465,7 +465,7 @@ footer{background:#060B1D;color:#A9B2D6}
     C.classList.toggle('n2',N>=2);cabo.classList.toggle('on',N>0);cabo.style.setProperty('--vel',(2.1-N*.12).toFixed(2)+'s');$('inicio').style.setProperty('--brilho',(N/12).toFixed(2));
     $('np').textContent=N?N+(N>1?' painéis':' painel'):'Sem painel';$('kw').textContent=N?br(N*POR)+' kWh por mês':'casa apagada';$('menos').disabled=!N;$('mais').disabled=N>11;
     var p=PASSOS[ult],q=PASSOS[ult+1];
-    if(p){tag.style.opacity=1;tag.style.left=p.x+'%';tag.style.top='calc('+p.y+'% - 22px)';tag.innerHTML=p.tag+'<small>'+p.kwh+'</small>'}else tag.style.opacity=0;
+    if(p){tag.style.opacity=1;tag.style.top='calc('+p.y+'% - 22px)';tag.innerHTML=p.tag+'<small>'+p.kwh+'</small>';var cr=C.getBoundingClientRect(),mw=tag.offsetWidth/2+8;al=cr.width*p.x/100,lx=Math.max(mw-cr.left,Math.min(innerWidth-mw-cr.left,al));tag.style.left=lx/cr.width*100+'%';tag.style.setProperty('--d',(al-lx).toFixed(1)+'px')}else tag.style.opacity=0;
     var bs='luzes, geladeira, TV, ventilador',f=!N?'Toque no telhado para pôr o primeiro painel.':['Ligado: luzes e geladeira.','Ligado: '+bs+' e máquina de lavar.','Ligado: '+bs+', máquina de lavar e o ar de um quarto.','Ligado: '+bs+', máquina de lavar e o ar dos dois quartos.','Ligado: '+bs+', máquina de lavar e o ar dos quartos e da sala.',"A casa inteira ligada, com freezer e bomba-d'água.",'A casa inteira ligada, e ainda sobram '+br(N*POR-690)+' kWh para virar crédito.'][ult];
     if(N&&q)f+=' Com mais '+(q.n-N)+', '+q.liga+'.';
     $('frase').textContent=f}
@@ -513,7 +513,7 @@ footer{background:#060B1D;color:#A9B2D6}
   $('uso').addEventListener('change',soma);soma();
 
   /* o botão flutuante sai de cena quando já há um botão de pedido na tela */
-  if('IntersectionObserver' in window){var vis=[],zp=D.querySelector('.zap'),oz=new IntersectionObserver(function(es){es.forEach(function(e){var k=vis.indexOf(e.target);if(e.isIntersecting&&k<0)vis.push(e.target);if(!e.isIntersecting&&k>=0)vis.splice(k,1)});zp.classList.toggle('some',vis.length>0)});[].forEach.call(D.querySelectorAll('.env,.mesa .btn'),function(e){oz.observe(e)})}
+  if('IntersectionObserver' in window){var vis=[],zp=D.querySelector('.zap'),oz=new IntersectionObserver(function(es){es.forEach(function(e){var k=vis.indexOf(e.target);if(e.isIntersecting&&k<0)vis.push(e.target);if(!e.isIntersecting&&k>=0)vis.splice(k,1)});zp.classList.toggle('some',vis.length>0)});[].forEach.call(D.querySelectorAll('.env,.mesa .btn,#lista,#leva'),function(e){oz.observe(e)})}
 
   /* apagão: 4,5 kWh úteis; potência com tudo ligado de noite, pela mesma tabela dos aparelhos */
   var C2=$('casa2'),fon=[0,1,2,3,7].map(function(k){var g=new Image();g.src=im[k].src;g.alt='';C2.appendChild(g);return g}),rede=true,bat=false,W=[176,406,1081],FR=['Ficam ligadas as luzes e a geladeira.','Ficam ligadas as luzes, a geladeira, a TV e o ventilador.','Fica ligado tudo isso e mais o ar de um quarto.'];

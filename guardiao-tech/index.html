@@ -10,7 +10,7 @@
    - Gravação: câmera Full HD a 2 Mbps = 21,6 GB por dia.
 
   IDENTIDADE: real. Símbolo e nome redesenhados das artes do Google da empresa; faltam os arquivos originais. O perfil do Instagram usa outro desenho, com letras serifadas: perguntar qual vale.
-  LOTE EM 3D: three.js, em ferramentas-kit/maquetes/cena-guardiao.js; o modelo sai do Blender (lote.py). Sem 3D no aparelho, aparece a imagem parada.
+  LOTE EM 3D: three.js, em ferramentas-kit/gt3d/cena.js; o modelo sai do Blender (lote.py). Sem 3D no aparelho, aparece a imagem parada.
 
   TROCAR ANTES DE PUBLICAR (class="ex", fundo amarelo): garantia, pagamento e as contas de lente e de gravação.
   Também: faixa "Protótipo", rodapé, <meta name="robots"> e https://exemplo.com.br.
@@ -4340,7 +4340,7 @@ three/build/three.module.js:
   $('uso').addEventListener('change',msg);
 
   /* o botão flutuante sai de cena quando já há um botão de pedido na tela */
-  if('IntersectionObserver' in window){var vis=[],zp=D.querySelector('.zap'),oz=new IntersectionObserver(function(es){es.forEach(function(e){var k=vis.indexOf(e.target);if(e.isIntersecting&&k<0)vis.push(e.target);if(!e.isIntersecting&&k>=0)vis.splice(k,1)});zp.classList.toggle('some',vis.length>0)});[].forEach.call(D.querySelectorAll('.env,.envp'),function(e){oz.observe(e)})}
+  if('IntersectionObserver' in window){var vis=[],zp=D.querySelector('.zap'),oz=new IntersectionObserver(function(es){es.forEach(function(e){var k=vis.indexOf(e.target);if(e.isIntersecting&&k<0)vis.push(e.target);if(!e.isIntersecting&&k>=0)vis.splice(k,1)});zp.classList.toggle('some',vis.length>0)});[].forEach.call(D.querySelectorAll('.env,.envp,#quem,#dias'),function(e){oz.observe(e)})}
   try{GUARDA.inicia({canvas:$('gl'),palco:$('p3'),vista:$('vista'),tela:$('tela'),marca:$('alvo'),eu:$('eu'),pinos:pn},LOTE)}
   catch(e){$('p3').classList.add('semtela');$('gl').remove();try{GUARDA.cobertura()}catch(x){}}
   GUARDA.ouve(mostra);lista();
