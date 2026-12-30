@@ -4267,7 +4267,7 @@ three/build/three.module.js:
   var GR=[['Terreno',['roc','sap','pla','mot']],['Estrutura',['and','esc','bet','con','ali']],['Pintura e acabamento',['air','lpa','orb','ang','esm','lav']],['Quebrar, furar e apoio',['m6','m15','par','com','bom']]];
   var L=[],dias=1,A={h:5,t:1,on:false},ei=-1;
   var br=function(v){return 'R$ '+v.toLocaleString('pt-BR')};
-  function nome(k){return k=='and'&&A.on?A.t+(A.t>1?' torres':' torre')+' de andaime, piso a '+(A.h-2)+' m':E[k].n}
+  function nome(k){return k=='and'&&A.on?A.t+(A.t>1?' torres':' torre')+' de andaime, piso a '+(A.h-2)+'\u00a0m':E[k].n}
   function preco(k){var e=E[k];if(e.d)return e.d*dias;if(e.s&&dias>=7)return e.s*dias;return 0}
   function troca(k,v){var i=L.indexOf(k);if(v===undefined)v=i<0;if(v&&i<0)L.push(k);if(!v&&i>=0){L.splice(i,1);if(k=='and')A.on=false}mostra()}
 
